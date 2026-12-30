@@ -7,15 +7,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1560398_voxel-bro-fishing-overhaul.jpg",
     "downloadUrl": "mods/1560398_voxel-bro-fishing-overhaul_Voxel Bro Fishing Overhaul.mcpack",
-    "demoStats": {
-      "downloads": 347429,
-      "rating": 4.5,
-      "ratingCount": 12891
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "3a04a8b061c10e74f70db8fd"
+    "statsId": "3a04a8b061c10e74f70db8fd",
+    "estimatedDownloads": 347429,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -25,15 +21,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1529257_voxel-bro-mystery-box.jpg",
     "downloadUrl": "mods/1529257_voxel-bro-mystery-box_Voxel Bro Mystery box.mcpack",
-    "demoStats": {
-      "downloads": 709301,
-      "rating": 4.9,
-      "ratingCount": 16752
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "bf7c3aa393b83afa190fc219"
+    "statsId": "bf7c3aa393b83afa190fc219",
+    "estimatedDownloads": 709301,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -43,15 +35,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1528438_voxel-mobs-rpg-monster-leveling.jpg",
     "downloadUrl": "mods/1528438_voxel-mobs-rpg-monster-leveling_Voxel Mobs.mcpack",
-    "demoStats": {
-      "downloads": 443689,
-      "rating": 3.7,
-      "ratingCount": 15199
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "198446a58e2fd717b81d917d"
+    "statsId": "198446a58e2fd717b81d917d",
+    "estimatedDownloads": 443689,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -61,15 +49,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1528333_voxel-tools-advanced-mining.jpg",
     "downloadUrl": "mods/1528333_voxel-tools-advanced-mining_Voxel Tools.mcpack",
-    "demoStats": {
-      "downloads": 967860,
-      "rating": 4.8,
-      "ratingCount": 19051
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "da69666b045dc0555091e8df"
+    "statsId": "da69666b045dc0555091e8df",
+    "estimatedDownloads": 967860,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -79,15 +63,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1614905_voxelbro-blood-moon.jpg",
     "downloadUrl": "mods/1614905_voxelbro-blood-moon_VOXELBRO Blood Moon.mcpack",
-    "demoStats": {
-      "downloads": 349269,
-      "rating": 4.0,
-      "ratingCount": 8155
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "952240b38a75a6eacbaef16b"
+    "statsId": "952240b38a75a6eacbaef16b",
+    "estimatedDownloads": 349269,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -97,15 +77,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1518937_voxelbro-combat-plus.jpg",
     "downloadUrl": "mods/1518937_voxelbro-combat-plus_VOXELBRO_Combat_Plus_v1.1.mcpack",
-    "demoStats": {
-      "downloads": 282527,
-      "rating": 4.2,
-      "ratingCount": 9749
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6974217be24a03e22c51a941"
+    "statsId": "6974217be24a03e22c51a941",
+    "estimatedDownloads": 282527,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -115,15 +91,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1530053_voxelbro-defense-grid.jpg",
     "downloadUrl": "mods/1530053_voxelbro-defense-grid_VOXELBRO Defense Grid.mcpack",
-    "demoStats": {
-      "downloads": 516868,
-      "rating": 3.9,
-      "ratingCount": 5837
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c8e5a18e89deb75192ef93d3"
+    "statsId": "c8e5a18e89deb75192ef93d3",
+    "estimatedDownloads": 516868,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -133,15 +105,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1525164_voxelbro-reconnet-security-cameras.jpg",
     "downloadUrl": "mods/1525164_voxelbro-reconnet-security-cameras_VOXELBRO ReconNet.mcpack",
-    "demoStats": {
-      "downloads": 672914,
-      "rating": 4.7,
-      "ratingCount": 10022
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "05d49647edd80d4703e1cc12"
+    "statsId": "05d49647edd80d4703e1cc12",
+    "estimatedDownloads": 672914,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -151,15 +119,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1622091_voxelbro-skill-tree-rpg.jpg",
     "downloadUrl": "mods/1622091_voxelbro-skill-tree-rpg_VB_Skill_Tree_RPG.mcpack",
-    "demoStats": {
-      "downloads": 916645,
-      "rating": 3.7,
-      "ratingCount": 8110
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c235c59a96848039eb5422f6"
+    "statsId": "c235c59a96848039eb5422f6",
+    "estimatedDownloads": 916645,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -169,15 +133,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1525429_voxelbro-voidblock-rift-survival.jpg",
     "downloadUrl": "mods/1525429_voxelbro-voidblock-rift-survival_VoidBlock.mcpack",
-    "demoStats": {
-      "downloads": 114859,
-      "rating": 3.6,
-      "ratingCount": 4047
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "bd17f5e848209212178910b4"
+    "statsId": "bd17f5e848209212178910b4",
+    "estimatedDownloads": 114859,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -187,15 +147,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1590643_voxens-ores-gears.jpg",
     "downloadUrl": "mods/1590643_voxens-ores-gears_Voxen's_Ores_and_Gears.mcaddon",
-    "demoStats": {
-      "downloads": 316170,
-      "rating": 4.8,
-      "ratingCount": 3686
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "10984dc2c722440fa4f1d6ee"
+    "statsId": "10984dc2c722440fa4f1d6ee",
+    "estimatedDownloads": 316170,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -205,15 +161,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1598862_voxens-uncrafting-table.jpg",
     "downloadUrl": "mods/1598862_voxens-uncrafting-table_Uncrafting_Table.mcaddon",
-    "demoStats": {
-      "downloads": 718224,
-      "rating": 3.7,
-      "ratingCount": 6957
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a2753e14e4b7e0e1daab7f4b"
+    "statsId": "a2753e14e4b7e0e1daab7f4b",
+    "estimatedDownloads": 718224,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -223,15 +175,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1417983_vulture-bird.jpg",
     "downloadUrl": "mods/1417983_vulture-bird_Vulture _1767156843859.mcaddon",
-    "demoStats": {
-      "downloads": 756215,
-      "rating": 4.1,
-      "ratingCount": 9277
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1fba4d20d361b9505edbe3e6"
+    "statsId": "1fba4d20d361b9505edbe3e6",
+    "estimatedDownloads": 756215,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -241,15 +189,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1543840_waifu-bs.jpg",
     "downloadUrl": "mods/1543840_waifu-bs_waifu+ 1.05 bp + rp.mcaddon",
-    "demoStats": {
-      "downloads": 149800,
-      "rating": 4.7,
-      "ratingCount": 4053
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "d67d6e731c6675e6ecde24f0"
+    "statsId": "d67d6e731c6675e6ecde24f0",
+    "estimatedDownloads": 149800,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -259,15 +203,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1509793_waifu-player.jpg",
     "downloadUrl": "mods/1509793_waifu-player_waifu player 1.4 bp.mcpack",
-    "demoStats": {
-      "downloads": 678160,
-      "rating": 4.9,
-      "ratingCount": 29884
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1482aa7d28a5ce72219301ab"
+    "statsId": "1482aa7d28a5ce72219301ab",
+    "estimatedDownloads": 678160,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -277,15 +217,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1399611_waifu-yandere-gh.jpg",
     "downloadUrl": "mods/1399611_waifu-yandere-gh_gh_waifu_yandere 1.0.7.mcaddon",
-    "demoStats": {
-      "downloads": 880605,
-      "rating": 3.8,
-      "ratingCount": 34335
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "134802a8ad4a00d87b92111a"
+    "statsId": "134802a8ad4a00d87b92111a",
+    "estimatedDownloads": 880605,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -295,15 +231,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1512991_waifus-gif-paintings.jpg",
     "downloadUrl": "mods/1512991_waifus-gif-paintings_Gif paintings w.mcaddon",
-    "demoStats": {
-      "downloads": 589902,
-      "rating": 4.3,
-      "ratingCount": 7732
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "843ab033bb80a2a80e2ed22b"
+    "statsId": "843ab033bb80a2a80e2ed22b",
+    "estimatedDownloads": 589902,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -313,15 +245,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1400983_walk-straight-only.jpg",
     "downloadUrl": "mods/1400983_walk-straight-only_Walk Straight Only Pack.mcpack",
-    "demoStats": {
-      "downloads": 469402,
-      "rating": 5.0,
-      "ratingCount": 10063
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "beddcb94c1090904cf400986"
+    "statsId": "beddcb94c1090904cf400986",
+    "estimatedDownloads": 469402,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -331,15 +259,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1374351_walkie-talkie-add-on.jpg",
     "downloadUrl": "mods/1374351_walkie-talkie-add-on_Radios RP v2.6.mcaddon",
-    "demoStats": {
-      "downloads": 24157,
-      "rating": 4.7,
-      "ratingCount": 615
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "e6c5664dd52b303db46ed68a"
+    "statsId": "e6c5664dd52b303db46ed68a",
+    "estimatedDownloads": 24157,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -349,15 +273,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1607349_walking-spawns-random-blocks.jpg",
     "downloadUrl": "mods/1607349_walking-spawns-random-blocks_Walking Spawns Random Blocks 1.1.0.mcpack",
-    "demoStats": {
-      "downloads": 757931,
-      "rating": 3.6,
-      "ratingCount": 13542
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "89973ef1625ab7b96b6a3a9e"
+    "statsId": "89973ef1625ab7b96b6a3a9e",
+    "estimatedDownloads": 757931,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -367,15 +287,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1481637_wall-sizer.jpg",
     "downloadUrl": "mods/1481637_wall-sizer_quick_resize_mcbe.mcaddon",
-    "demoStats": {
-      "downloads": 914804,
-      "rating": 4.3,
-      "ratingCount": 36190
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c19b59cc481c9dba035eb7fb"
+    "statsId": "c19b59cc481c9dba035eb7fb",
+    "estimatedDownloads": 914804,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -385,15 +301,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1326461_wans-brickloom.jpg",
     "downloadUrl": "mods/1326461_wans-brickloom_brickloom1.0.5.mcaddon",
-    "demoStats": {
-      "downloads": 200912,
-      "rating": 4.4,
-      "ratingCount": 6605
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "711cb80f8de09564ea5bbdc5"
+    "statsId": "711cb80f8de09564ea5bbdc5",
+    "estimatedDownloads": 200912,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -403,15 +315,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1442988_wans-crazy-boots.jpg",
     "downloadUrl": "mods/1442988_wans-crazy-boots_wan_crazy_boots_v1.0.1.mcaddon",
-    "demoStats": {
-      "downloads": 877509,
-      "rating": 4.4,
-      "ratingCount": 22679
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6fb0695b6e42c1b97f7a80e1"
+    "statsId": "6fb0695b6e42c1b97f7a80e1",
+    "estimatedDownloads": 877509,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -421,15 +329,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1538378_wans-dynamic-pathways.jpg",
     "downloadUrl": "mods/1538378_wans-dynamic-pathways_wans_dynamic_pathways1.0.2.mcaddon",
-    "demoStats": {
-      "downloads": 411460,
-      "rating": 4.1,
-      "ratingCount": 10454
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "df882fd8d3c0c221166b7c86"
+    "statsId": "df882fd8d3c0c221166b7c86",
+    "estimatedDownloads": 411460,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -439,15 +343,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1375258_wans-little-horrors.jpg",
     "downloadUrl": "mods/1375258_wans-little-horrors_Wan's Little Horrors 1.0.0.mcaddon",
-    "demoStats": {
-      "downloads": 667798,
-      "rating": 3.7,
-      "ratingCount": 24006
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "94ed30b0a9512cdf69424324"
+    "statsId": "94ed30b0a9512cdf69424324",
+    "estimatedDownloads": 667798,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -457,15 +357,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1510747_wans-moon-dimension.jpg",
     "downloadUrl": "mods/1510747_wans-moon-dimension_MoonDimension1.0.2.mcaddon",
-    "demoStats": {
-      "downloads": 635235,
-      "rating": 3.7,
-      "ratingCount": 9508
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1e2db7150aeb6c053c946498"
+    "statsId": "1e2db7150aeb6c053c946498",
+    "estimatedDownloads": 635235,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -475,15 +371,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1365257_redstone-caves.jpg",
     "downloadUrl": "mods/1365257_redstone-caves_redstone_cave_1.0.18.mcaddon",
-    "demoStats": {
-      "downloads": 801951,
-      "rating": 4.0,
-      "ratingCount": 14728
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "db44f9341dfb506573243db5"
+    "statsId": "db44f9341dfb506573243db5",
+    "estimatedDownloads": 801951,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -493,15 +385,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1257731_wans-shapeminer.jpg",
     "downloadUrl": "mods/1257731_wans-shapeminer_Wan's ShapeMiner1.2.1.mcaddon",
-    "demoStats": {
-      "downloads": 930108,
-      "rating": 3.8,
-      "ratingCount": 20321
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6c76a5e3e24869d2936e9e1a"
+    "statsId": "6c76a5e3e24869d2936e9e1a",
+    "estimatedDownloads": 930108,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -511,15 +399,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1337774_wans-watering-can.jpg",
     "downloadUrl": "mods/1337774_wans-watering-can_watering can1.1.0.mcaddon",
-    "demoStats": {
-      "downloads": 126777,
-      "rating": 3.7,
-      "ratingCount": 3935
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "640af51a678e3f4e84e05398"
+    "statsId": "640af51a678e3f4e84e05398",
+    "estimatedDownloads": 126777,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -529,15 +413,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1420747_wwcbe.jpg",
     "downloadUrl": "mods/1420747_wwcbe_wan_wincom1.0.4.mcaddon",
-    "demoStats": {
-      "downloads": 315631,
-      "rating": 4.7,
-      "ratingCount": 4848
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9cdb3222b611a204f9ea0ee3"
+    "statsId": "9cdb3222b611a204f9ea0ee3",
+    "estimatedDownloads": 315631,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -547,15 +427,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1174280_wan-xray.jpg",
     "downloadUrl": "mods/1174280_wan-xray_wan_xray_standalone_v1.1.0.mcaddon",
-    "demoStats": {
-      "downloads": 969417,
-      "rating": 4.3,
-      "ratingCount": 12461
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "094d0d7034418946b69f4c6c"
+    "statsId": "094d0d7034418946b69f4c6c",
+    "estimatedDownloads": 969417,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -565,15 +441,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1361011_wandering-trader-plus-addon-1.jpg",
     "downloadUrl": "mods/1361011_wandering-trader-plus-addon-1_Wandering_Trader_Plus_V1.0.5.mcaddon",
-    "demoStats": {
-      "downloads": 520811,
-      "rating": 4.7,
-      "ratingCount": 8265
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8458958680b468cf0e96dbb8"
+    "statsId": "8458958680b468cf0e96dbb8",
+    "estimatedDownloads": 520811,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -583,15 +455,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1614493_wandering-trader-plus-better-rare-trades.jpg",
     "downloadUrl": "mods/1614493_wandering-trader-plus-better-rare-trades_wandering-trader-plus-v1.0.0.mcaddon",
-    "demoStats": {
-      "downloads": 696209,
-      "rating": 3.7,
-      "ratingCount": 17245
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ac497ca6733a59a6e6df817e"
+    "statsId": "ac497ca6733a59a6e6df817e",
+    "estimatedDownloads": 696209,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -601,15 +469,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1283487_wandering-traders-op-trades.jpg",
     "downloadUrl": "mods/1283487_wandering-traders-op-trades_Wandering Trader's Custom Trades v1.3.mcaddon",
-    "demoStats": {
-      "downloads": 426962,
-      "rating": 4.6,
-      "ratingCount": 7250
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1023ca083677fed9fa77cbd1"
+    "statsId": "1023ca083677fed9fa77cbd1",
+    "estimatedDownloads": 426962,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -619,15 +483,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1507430_wap-5-locomotive.jpg",
     "downloadUrl": "mods/1507430_wap-5-locomotive_WAP 5 .mcaddon",
-    "demoStats": {
-      "downloads": 823342,
-      "rating": 4.8,
-      "ratingCount": 10325
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f95e7629cd5438e461fe940e"
+    "statsId": "f95e7629cd5438e461fe940e",
+    "estimatedDownloads": 823342,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -637,15 +497,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1477566_wap-7-locomotive.jpg",
     "downloadUrl": "mods/1477566_wap-7-locomotive_wap7.mcaddon",
-    "demoStats": {
-      "downloads": 191507,
-      "rating": 3.8,
-      "ratingCount": 5219
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "20ef449623945b1f9f4e8bff"
+    "statsId": "20ef449623945b1f9f4e8bff",
+    "estimatedDownloads": 191507,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -655,15 +511,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1632880_war-of-the-worlds-the-block-invasion-experiment.jpg",
     "downloadUrl": "mods/1632880_war-of-the-worlds-the-block-invasion-experiment_War of the Worlds the Block Invasion (Experiment).mcaddon",
-    "demoStats": {
-      "downloads": 957296,
-      "rating": 3.9,
-      "ratingCount": 27042
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "74104edf29ba8977e29ca28a"
+    "statsId": "74104edf29ba8977e29ca28a",
+    "estimatedDownloads": 957296,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -673,15 +525,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WarPlane.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WarPlane.mcaddon",
-    "demoStats": {
-      "downloads": 816866,
-      "rating": 3.7,
-      "ratingCount": 35639
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "029f75bf75027652483284f7"
+    "statsId": "029f75bf75027652483284f7",
+    "estimatedDownloads": 816866,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -691,15 +539,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WarTankV3.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WarTankV3.mcaddon",
-    "demoStats": {
-      "downloads": 207866,
-      "rating": 3.5,
-      "ratingCount": 7586
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "256742f0c9030c771f12b5bd"
+    "statsId": "256742f0c9030c771f12b5bd",
+    "estimatedDownloads": 207866,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -709,15 +553,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1381996_warblocks-warthunder.jpg",
     "downloadUrl": "mods/1381996_warblocks-warthunder_Warthunder Minecraft Bedrock.mcaddon",
-    "demoStats": {
-      "downloads": 732958,
-      "rating": 3.6,
-      "ratingCount": 12863
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8acf414b567607949c18e1c7"
+    "statsId": "8acf414b567607949c18e1c7",
+    "estimatedDownloads": 732958,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -727,15 +567,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1398965_warden-expansion-monster.jpg",
     "downloadUrl": "mods/1398965_warden-expansion-monster_warden_expansion 0.2.0 bp.mcpack",
-    "demoStats": {
-      "downloads": 648809,
-      "rating": 4.0,
-      "ratingCount": 21094
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "583ab90e6c2a1ff6c4b20323"
+    "statsId": "583ab90e6c2a1ff6c4b20323",
+    "estimatedDownloads": 648809,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -745,15 +581,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1626285_warden-expansion.jpg",
     "downloadUrl": "mods/1626285_warden-expansion_minotauro re.mcaddon",
-    "demoStats": {
-      "downloads": 893542,
-      "rating": 4.5,
-      "ratingCount": 10004
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "27a0769d26817b20d92bf61e"
+    "statsId": "27a0769d26817b20d92bf61e",
+    "estimatedDownloads": 893542,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -763,15 +595,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1461305_warden-expansion-me.jpg",
     "downloadUrl": "mods/1461305_warden-expansion-me_warden expansion (me) 1.10 bp.mcpack",
-    "demoStats": {
-      "downloads": 839372,
-      "rating": 4.7,
-      "ratingCount": 17211
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "48c4db2fdff462927d15e31c"
+    "statsId": "48c4db2fdff462927d15e31c",
+    "estimatedDownloads": 839372,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -781,15 +609,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1348986_warden-plus-extended.jpg",
     "downloadUrl": "mods/1348986_warden-plus-extended_Warden PLUS+ EXTENDED 1.0.4.mcaddon",
-    "demoStats": {
-      "downloads": 629337,
-      "rating": 3.6,
-      "ratingCount": 23344
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "67bbb7f44fda60cf32be4c8e"
+    "statsId": "67bbb7f44fda60cf32be4c8e",
+    "estimatedDownloads": 629337,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -799,15 +623,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1530461_warden-power-bs.jpg",
     "downloadUrl": "mods/1530461_warden-power-bs_warden power 0.8 bp.mcpack",
-    "demoStats": {
-      "downloads": 938180,
-      "rating": 4.1,
-      "ratingCount": 28448
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8b1277825f49c6efd04a92c3"
+    "statsId": "8b1277825f49c6efd04a92c3",
+    "estimatedDownloads": 938180,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -817,15 +637,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1590296_wardends-revenge-port.jpg",
     "downloadUrl": "mods/1590296_wardends-revenge-port_wardend 1.0.1.mcaddon",
-    "demoStats": {
-      "downloads": 970676,
-      "rating": 4.9,
-      "ratingCount": 14125
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "244baa830ed241d6dcfa73b3"
+    "statsId": "244baa830ed241d6dcfa73b3",
+    "estimatedDownloads": 970676,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -835,15 +651,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1360077_wart-block-to-nether-wart.jpg",
     "downloadUrl": "mods/1360077_wart-block-to-nether-wart_Wart Block to Nether Wart Com.mcpack",
-    "demoStats": {
-      "downloads": 580731,
-      "rating": 4.2,
-      "ratingCount": 6439
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "cc9ac68b9b8ebf118d26aad8"
+    "statsId": "cc9ac68b9b8ebf118d26aad8",
+    "estimatedDownloads": 580731,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -853,15 +665,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1486582_warthogs.jpg",
     "downloadUrl": "mods/1486582_warthogs_warthogs_v2.1.0.mcaddon",
-    "demoStats": {
-      "downloads": 957166,
-      "rating": 3.6,
-      "ratingCount": 35297
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ec8a5e63df279f0bcb569546"
+    "statsId": "ec8a5e63df279f0bcb569546",
+    "estimatedDownloads": 957166,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -871,15 +679,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1457352_warthunder-ww2.jpg",
     "downloadUrl": "mods/1457352_warthunder-ww2_Warthunder Addon v1.4.mcaddon",
-    "demoStats": {
-      "downloads": 403408,
-      "rating": 3.7,
-      "ratingCount": 14486
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1a46398f9068430adb5e9fb7"
+    "statsId": "1a46398f9068430adb5e9fb7",
+    "estimatedDownloads": 403408,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -889,15 +693,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1488033_water-temperature-system.jpg",
     "downloadUrl": "mods/1488033_water-temperature-system_Water Temperature System v1.7.mcaddon",
-    "demoStats": {
-      "downloads": 840288,
-      "rating": 4.6,
-      "ratingCount": 11418
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "edda3d464c7630715bc1bc26"
+    "statsId": "edda3d464c7630715bc1bc26",
+    "estimatedDownloads": 840288,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -907,15 +707,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1424000_water-balloons.jpg",
     "downloadUrl": "mods/1424000_water-balloons_Water Balloons (V0.08).mcaddon",
-    "demoStats": {
-      "downloads": 848075,
-      "rating": 3.7,
-      "ratingCount": 33745
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "58192424322891af58fe3b8f"
+    "statsId": "58192424322891af58fe3b8f",
+    "estimatedDownloads": 848075,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -925,15 +721,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WaterBike.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WaterBike.mcaddon",
-    "demoStats": {
-      "downloads": 790952,
-      "rating": 3.9,
-      "ratingCount": 11325
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8ae919156afd6977d5547730"
+    "statsId": "8ae919156afd6977d5547730",
+    "estimatedDownloads": 790952,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -943,15 +735,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1414342_water-bucket-works-in-the-nether.jpg",
     "downloadUrl": "mods/1414342_water-bucket-works-in-the-nether_Water Bucket Works in the Nether[1.0.1].mcaddon",
-    "demoStats": {
-      "downloads": 334719,
-      "rating": 4.0,
-      "ratingCount": 2821
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9227c2f4f07f7098e94bc9b9"
+    "statsId": "9227c2f4f07f7098e94bc9b9",
+    "estimatedDownloads": 334719,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -961,15 +749,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1233142_water-magic.jpg",
     "downloadUrl": "mods/1233142_water-magic_Water Magic [26.30+].mcaddon",
-    "demoStats": {
-      "downloads": 41086,
-      "rating": 4.3,
-      "ratingCount": 453
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "219bb1972f5c74923452aa42"
+    "statsId": "219bb1972f5c74923452aa42",
+    "estimatedDownloads": 41086,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -979,15 +763,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1278573_water-rises-every-30-seconds.jpg",
     "downloadUrl": "mods/1278573_water-rises-every-30-seconds_Water Rises Every 30 Second v1.1.5.mcpack",
-    "demoStats": {
-      "downloads": 614298,
-      "rating": 3.7,
-      "ratingCount": 15077
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "78794a58fb31cbf68dfe3d57"
+    "statsId": "78794a58fb31cbf68dfe3d57",
+    "estimatedDownloads": 614298,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -997,15 +777,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1524290_water-world-aquatic-survival.jpg",
     "downloadUrl": "mods/1524290_water-world-aquatic-survival_Water World.mcpack",
-    "demoStats": {
-      "downloads": 950930,
-      "rating": 4.0,
-      "ratingCount": 33287
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "946158348e8bbf3191cc3285"
+    "statsId": "946158348e8bbf3191cc3285",
+    "estimatedDownloads": 950930,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1015,15 +791,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1624395_waterfall.jpg",
     "downloadUrl": "mods/1624395_waterfall_WATERFALL.mcaddon",
-    "demoStats": {
-      "downloads": 896508,
-      "rating": 4.8,
-      "ratingCount": 24562
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "35e5937735003929d1cdde6b"
+    "statsId": "35e5937735003929d1cdde6b",
+    "estimatedDownloads": 896508,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1033,15 +805,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1596365_wayfinder-hud.jpg",
     "downloadUrl": "mods/1596365_wayfinder-hud_Wayfinder_HUD.mcpack",
-    "demoStats": {
-      "downloads": 491025,
-      "rating": 3.7,
-      "ratingCount": 17908
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0fbf5d0b6e6014f524aed93f"
+    "statsId": "0fbf5d0b6e6014f524aed93f",
+    "estimatedDownloads": 491025,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1051,15 +819,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1622397_waymark.jpg",
     "downloadUrl": "mods/1622397_waymark_WayMark By @bl4z3master.mcaddon",
-    "demoStats": {
-      "downloads": 331734,
-      "rating": 3.5,
-      "ratingCount": 11693
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a9d121bc1dfd5262bddeb97f"
+    "statsId": "a9d121bc1dfd5262bddeb97f",
+    "estimatedDownloads": 331734,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1069,15 +833,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1477384_waypoint-compass.jpg",
     "downloadUrl": "mods/1477384_waypoint-compass_Waypoint Compass (V0.05).mcaddon",
-    "demoStats": {
-      "downloads": 181411,
-      "rating": 5.0,
-      "ratingCount": 6166
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8bc14a72baea66c8f58fe9e5"
+    "statsId": "8bc14a72baea66c8f58fe9e5",
+    "estimatedDownloads": 181411,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1087,15 +847,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1616338_waypoints-tamilcrafters.jpg",
     "downloadUrl": "mods/1616338_waypoints-tamilcrafters_waypoint+.mcaddon",
-    "demoStats": {
-      "downloads": 137726,
-      "rating": 3.6,
-      "ratingCount": 2513
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a95010f8a8af149e27701808"
+    "statsId": "a95010f8a8af149e27701808",
+    "estimatedDownloads": 137726,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1105,15 +861,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1469125_waypoints-teleport.jpg",
     "downloadUrl": "mods/1469125_waypoints-teleport_Waypoints.mcaddon",
-    "demoStats": {
-      "downloads": 345291,
-      "rating": 3.6,
-      "ratingCount": 14061
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6bbb45c3107133dad6c2c83b"
+    "statsId": "6bbb45c3107133dad6c2c83b",
+    "estimatedDownloads": 345291,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1123,15 +875,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1358434_ways-of-the-eye.jpg",
     "downloadUrl": "mods/1358434_ways-of-the-eye_Ways Of The Eye §9[WOTE]§f_1759551429372.mcaddon",
-    "demoStats": {
-      "downloads": 99279,
-      "rating": 4.0,
-      "ratingCount": 3609
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "de7e1df8434eaf52e7f7350f"
+    "statsId": "de7e1df8434eaf52e7f7350f",
+    "estimatedDownloads": 99279,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1141,15 +889,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1394686_waystones.jpg",
     "downloadUrl": "mods/1394686_waystones_Waystone Add-on.mcaddon",
-    "demoStats": {
-      "downloads": 613356,
-      "rating": 4.1,
-      "ratingCount": 19307
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ea5d003415b74feea8d50473"
+    "statsId": "ea5d003415b74feea8d50473",
+    "estimatedDownloads": 613356,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1159,15 +903,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1616084_waystones-lite-fast-travel-network.jpg",
     "downloadUrl": "mods/1616084_waystones-lite-fast-travel-network_waystones-lite-v1.0.0.mcaddon",
-    "demoStats": {
-      "downloads": 73085,
-      "rating": 3.8,
-      "ratingCount": 2897
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "18da4a92daef9066c14e7fe1"
+    "statsId": "18da4a92daef9066c14e7fe1",
+    "estimatedDownloads": 73085,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1177,15 +917,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1500902_weapon-combiner-revamp.jpg",
     "downloadUrl": "mods/1500902_weapon-combiner-revamp_Weapon Combiner Revamp V1.1.mcaddon",
-    "demoStats": {
-      "downloads": 977528,
-      "rating": 3.9,
-      "ratingCount": 20964
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "21bc4976ae82ec13d556c1ad"
+    "statsId": "21bc4976ae82ec13d556c1ad",
+    "estimatedDownloads": 977528,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1195,15 +931,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1512729_weapon-evolution-adaptive-combat.jpg",
     "downloadUrl": "mods/1512729_weapon-evolution-adaptive-combat_Weapon Evolution.mcpack",
-    "demoStats": {
-      "downloads": 381036,
-      "rating": 3.7,
-      "ratingCount": 12937
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "116cf75e65af9eebc82f4d95"
+    "statsId": "116cf75e65af9eebc82f4d95",
+    "estimatedDownloads": 381036,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1213,15 +945,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1450043_weapon-expansion-gh.jpg",
     "downloadUrl": "mods/1450043_weapon-expansion-gh_weapon expansion 1.1.0 bp.mcpack",
-    "demoStats": {
-      "downloads": 669991,
-      "rating": 4.8,
-      "ratingCount": 23763
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "95c14043f9728720f03dcea9"
+    "statsId": "95c14043f9728720f03dcea9",
+    "estimatedDownloads": 669991,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1231,15 +959,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1591216_basic-weapons-lvl-up-by-mojojo.jpg",
     "downloadUrl": "mods/1591216_basic-weapons-lvl-up-by-mojojo_Mojojo's Weapon's lvl Up-Dark Forge-V2.0.100-(HOT-FIX).mcpack",
-    "demoStats": {
-      "downloads": 748476,
-      "rating": 4.5,
-      "ratingCount": 31928
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "818b4051dec1236d1e87759d"
+    "statsId": "818b4051dec1236d1e87759d",
+    "estimatedDownloads": 748476,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1249,15 +973,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1530098_weapon-candy-scythe.jpg",
     "downloadUrl": "mods/1530098_weapon-candy-scythe_candy_scythe_v1_4_mini_update2__2_ fix bug.mcaddon",
-    "demoStats": {
-      "downloads": 211847,
-      "rating": 3.7,
-      "ratingCount": 4075
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6fe373818688b7ebae3a47fd"
+    "statsId": "6fe373818688b7ebae3a47fd",
+    "estimatedDownloads": 211847,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1267,15 +987,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1531651_weapon-endbringer-sword.jpg",
     "downloadUrl": "mods/1531651_weapon-endbringer-sword_YTAUN_EndbringerSword_v2_1.mcaddon",
-    "demoStats": {
-      "downloads": 512058,
-      "rating": 3.7,
-      "ratingCount": 6683
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8edb311482bec840c03f12fc"
+    "statsId": "8edb311482bec840c03f12fc",
+    "estimatedDownloads": 512058,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1285,15 +1001,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1415706_weapons-expansion-v1.jpg",
     "downloadUrl": "mods/1415706_weapons-expansion-v1_Weapons and Utilities Expansion 1.1.0.mcaddon",
-    "demoStats": {
-      "downloads": 844578,
-      "rating": 3.8,
-      "ratingCount": 34270
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "70dd7579bf32eff50001c8b4"
+    "statsId": "70dd7579bf32eff50001c8b4",
+    "estimatedDownloads": 844578,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1303,15 +1015,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WeaponsLiteUn1.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WeaponsLiteUn1.mcaddon",
-    "demoStats": {
-      "downloads": 369545,
-      "rating": 3.7,
-      "ratingCount": 5049
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "fc9fc8aa39b229880771f4e3"
+    "statsId": "fc9fc8aa39b229880771f4e3",
+    "estimatedDownloads": 369545,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1321,15 +1029,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1252430_weapons-plus.jpg",
     "downloadUrl": "mods/1252430_weapons-plus_Weapons + 0.9 RP.mcpack",
-    "demoStats": {
-      "downloads": 661180,
-      "rating": 4.3,
-      "ratingCount": 18091
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ccc65ac1943a4ba57289b9d8"
+    "statsId": "ccc65ac1943a4ba57289b9d8",
+    "estimatedDownloads": 661180,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1339,15 +1043,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1122631_weapons-plus-3d-reloaded-addon.jpg",
     "downloadUrl": "mods/1122631_weapons-plus-3d-reloaded-addon_Weapons+ 3D reloaded.mcaddon",
-    "demoStats": {
-      "downloads": 665705,
-      "rating": 4.5,
-      "ratingCount": 14034
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a1c02c63457627284464b6c0"
+    "statsId": "a1c02c63457627284464b6c0",
+    "estimatedDownloads": 665705,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1357,15 +1057,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1548930_swords-demonic-sword.jpg",
     "downloadUrl": "mods/1548930_swords-demonic-sword_DEMONIC_SWORD_v2_1.mcaddon",
-    "demoStats": {
-      "downloads": 676991,
-      "rating": 4.2,
-      "ratingCount": 11353
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "749f8bf19fe5684f578a52d6"
+    "statsId": "749f8bf19fe5684f578a52d6",
+    "estimatedDownloads": 676991,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1375,15 +1071,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1541924_weapons-katana-of-the-void.jpg",
     "downloadUrl": "mods/1541924_weapons-katana-of-the-void_WEAPONS-KATANA_OF_THE_VOID_1_1_0.mcaddon",
-    "demoStats": {
-      "downloads": 628759,
-      "rating": 4.1,
-      "ratingCount": 27488
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "49d7980ce9e63a76668253bc"
+    "statsId": "49d7980ce9e63a76668253bc",
+    "estimatedDownloads": 628759,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1393,15 +1085,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1559731_weapons-yamato-katana.jpg",
     "downloadUrl": "mods/1559731_weapons-yamato-katana_SWORD-YAMATON_SWORD_1781591035795__2_ fix bug.mcaddon",
-    "demoStats": {
-      "downloads": 379752,
-      "rating": 4.4,
-      "ratingCount": 9006
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "33165b4291c7d18bf0448aeb"
+    "statsId": "33165b4291c7d18bf0448aeb",
+    "estimatedDownloads": 379752,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1411,15 +1099,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1431798_wear-anything.jpg",
     "downloadUrl": "mods/1431798_wear-anything_Wear Anything [1.5.8].mcaddon",
-    "demoStats": {
-      "downloads": 459729,
-      "rating": 4.8,
-      "ratingCount": 11786
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "09260ec9aff90f95b3fa5e58"
+    "statsId": "09260ec9aff90f95b3fa5e58",
+    "estimatedDownloads": 459729,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1429,15 +1113,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1482024_weather-immersion-r.jpg",
     "downloadUrl": "mods/1482024_weather-immersion-r_Weather Immersion v1.4.mcaddon",
-    "demoStats": {
-      "downloads": 830464,
-      "rating": 4.3,
-      "ratingCount": 11558
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9645644d7ebef6c2c0026e27"
+    "statsId": "9645644d7ebef6c2c0026e27",
+    "estimatedDownloads": 830464,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1447,15 +1127,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WeatherMachineAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WeatherMachineAddon.mcaddon",
-    "demoStats": {
-      "downloads": 528309,
-      "rating": 4.8,
-      "ratingCount": 17987
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "2f13d50ae2fa12738aef78c0"
+    "statsId": "2f13d50ae2fa12738aef78c0",
+    "estimatedDownloads": 528309,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1465,15 +1141,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1510883_weather-mage-eu.jpg",
     "downloadUrl": "mods/1510883_weather-mage-eu_weather_mage 1.6.mcaddon",
-    "demoStats": {
-      "downloads": 272348,
-      "rating": 3.8,
-      "ratingCount": 4107
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f9f1d9fcaac3d80bb42132af"
+    "statsId": "f9f1d9fcaac3d80bb42132af",
+    "estimatedDownloads": 272348,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1483,15 +1155,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1625983_weathers-rumble.jpg",
     "downloadUrl": "mods/1625983_weathers-rumble_Weathers Rumble 1.3.mcaddon",
-    "demoStats": {
-      "downloads": 181052,
-      "rating": 4.8,
-      "ratingCount": 6450
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ce31923d8e8c98b0894c8c37"
+    "statsId": "ce31923d8e8c98b0894c8c37",
+    "estimatedDownloads": 181052,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1501,15 +1169,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WeaversAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WeaversAddon.mcaddon",
-    "demoStats": {
-      "downloads": 492381,
-      "rating": 4.4,
-      "ratingCount": 4184
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "165693e0903585f8173396bd"
+    "statsId": "165693e0903585f8173396bd",
+    "estimatedDownloads": 492381,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1519,15 +1183,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WeaversAddonV11.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WeaversAddonV11.mcaddon",
-    "demoStats": {
-      "downloads": 658223,
-      "rating": 4.0,
-      "ratingCount": 21361
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "666fe04ff23d9f61c60e9934"
+    "statsId": "666fe04ff23d9f61c60e9934",
+    "estimatedDownloads": 658223,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1537,15 +1197,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1351257_wednesday.jpg",
     "downloadUrl": "mods/1351257_wednesday_wednesday 1.0.9 rp.mcpack",
-    "demoStats": {
-      "downloads": 23451,
-      "rating": 3.7,
-      "ratingCount": 617
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "831797c4f21f95bcda4a32f9"
+    "statsId": "831797c4f21f95bcda4a32f9",
+    "estimatedDownloads": 23451,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1555,15 +1211,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1310350_wells-rpg-adventure.jpg",
     "downloadUrl": "mods/1310350_wells-rpg-adventure_Wells RPG Adventure 1.5.8.mcaddon",
-    "demoStats": {
-      "downloads": 16445,
-      "rating": 4.8,
-      "ratingCount": 490
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a1edc61ff0d462b95715b470"
+    "statsId": "a1edc61ff0d462b95715b470",
+    "estimatedDownloads": 16445,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1573,15 +1225,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1582752_wemmbu-pvp-music-pack.jpg",
     "downloadUrl": "mods/1582752_wemmbu-pvp-music-pack_Wemmbu PVP Music Pack v0.1.0.mcpack",
-    "demoStats": {
-      "downloads": 932757,
-      "rating": 5.0,
-      "ratingCount": 39897
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "378670715fa9dc540b9601ee"
+    "statsId": "378670715fa9dc540b9601ee",
+    "estimatedDownloads": 932757,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1591,15 +1239,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1445403_western-wardrobe.jpg",
     "downloadUrl": "mods/1445403_western-wardrobe_WesternWardrobeV2.1.mcaddon",
-    "demoStats": {
-      "downloads": 400171,
-      "rating": 4.4,
-      "ratingCount": 15797
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "3805e2d661806ad6017e45be"
+    "statsId": "3805e2d661806ad6017e45be",
+    "estimatedDownloads": 400171,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1609,15 +1253,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WhaleSharkAddon11.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WhaleSharkAddon11.mcaddon",
-    "demoStats": {
-      "downloads": 705178,
-      "rating": 3.8,
-      "ratingCount": 19623
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "3aa468679b6ac753eaa112fa"
+    "statsId": "3aa468679b6ac753eaa112fa",
+    "estimatedDownloads": 705178,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1627,15 +1267,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/974573_waila.jpg",
     "downloadUrl": "mods/974573_waila_WAILA.v5.1.1.r4isen1920.mcaddon",
-    "demoStats": {
-      "downloads": 843989,
-      "rating": 4.2,
-      "ratingCount": 31799
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "87462cd0238f2d7fd2214570"
+    "statsId": "87462cd0238f2d7fd2214570",
+    "estimatedDownloads": 843989,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1645,15 +1281,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1450780_warhammer-40k-armory.jpg",
     "downloadUrl": "mods/1450780_warhammer-40k-armory_UNZIP ME WHCMODS.mcaddon",
-    "demoStats": {
-      "downloads": 585443,
-      "rating": 3.9,
-      "ratingCount": 15530
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "44a0ee094c3f89c6bbf9c031"
+    "statsId": "44a0ee094c3f89c6bbf9c031",
+    "estimatedDownloads": 585443,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1663,15 +1295,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1586088_cadian-tank.jpg",
     "downloadUrl": "mods/1586088_cadian-tank_BP cadian tank.mcaddon",
-    "demoStats": {
-      "downloads": 340159,
-      "rating": 4.6,
-      "ratingCount": 13259
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "33c2746c7b2c4e5a9185a30a"
+    "statsId": "33c2746c7b2c4e5a9185a30a",
+    "estimatedDownloads": 340159,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1681,15 +1309,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1589133_whc-guns-and-armors.jpg",
     "downloadUrl": "mods/1589133_whc-guns-and-armors_WHC (APWP)_1783318100960.mcaddon",
-    "demoStats": {
-      "downloads": 930828,
-      "rating": 3.9,
-      "ratingCount": 23102
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "63a674631b60fbbae5c036f6"
+    "statsId": "63a674631b60fbbae5c036f6",
+    "estimatedDownloads": 930828,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1699,15 +1323,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1454361_wheel-of-creation-agriculture-update.jpg",
     "downloadUrl": "mods/1454361_wheel-of-creation-agriculture-update_v0.1.0-wheel_of_creation.mcaddon",
-    "demoStats": {
-      "downloads": 837120,
-      "rating": 4.1,
-      "ratingCount": 6704
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "2d73bc1fedc999c1449e704d"
+    "statsId": "2d73bc1fedc999c1449e704d",
+    "estimatedDownloads": 837120,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1717,15 +1337,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1472161_wheel-of-creation-combat-update.jpg",
     "downloadUrl": "mods/1472161_wheel-of-creation-combat-update_v1.0.0-woc_combat_update_resource.mcpack",
-    "demoStats": {
-      "downloads": 152345,
-      "rating": 3.9,
-      "ratingCount": 4458
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f460a6e7428bc4351d132e5b"
+    "statsId": "f460a6e7428bc4351d132e5b",
+    "estimatedDownloads": 152345,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1735,15 +1351,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1491628_wheel-of-creation-ecological-spawns.jpg",
     "downloadUrl": "mods/1491628_wheel-of-creation-ecological-spawns_ecological-spawns_rp_v1.0.0.mcpack",
-    "demoStats": {
-      "downloads": 89175,
-      "rating": 3.5,
-      "ratingCount": 1276
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "7bcf9ac77119ac4accc712bc"
+    "statsId": "7bcf9ac77119ac4accc712bc",
+    "estimatedDownloads": 89175,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1753,15 +1365,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1468086_wheel-of-creation-geographical-mining.jpg",
     "downloadUrl": "mods/1468086_wheel-of-creation-geographical-mining_v1.0.0-woc_geographic_mining_behavior.mcpack",
-    "demoStats": {
-      "downloads": 659249,
-      "rating": 4.9,
-      "ratingCount": 15479
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a602e10914b77beea7091980"
+    "statsId": "a602e10914b77beea7091980",
+    "estimatedDownloads": 659249,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1771,15 +1379,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1445406_wheel-of-creation-natural-trees.jpg",
     "downloadUrl": "mods/1445406_wheel-of-creation-natural-trees_v0.1.0-woc_natural_trees.mcaddon",
-    "demoStats": {
-      "downloads": 225916,
-      "rating": 4.1,
-      "ratingCount": 9397
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "17f7a17674d80ed1d9c63969"
+    "statsId": "17f7a17674d80ed1d9c63969",
+    "estimatedDownloads": 225916,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1789,15 +1393,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1319712_when-you-crouch-you-fart.jpg",
     "downloadUrl": "mods/1319712_when-you-crouch-you-fart_WhenYouCrouchYouFart(v3).mcaddon",
-    "demoStats": {
-      "downloads": 234113,
-      "rating": 4.7,
-      "ratingCount": 3296
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "890e20c4c0f684235ceb6b8f"
+    "statsId": "890e20c4c0f684235ceb6b8f",
+    "estimatedDownloads": 234113,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1807,15 +1407,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1570422_whetstone.jpg",
     "downloadUrl": "mods/1570422_whetstone_whetstoneV2.0.3.mcpack",
-    "demoStats": {
-      "downloads": 6397,
-      "rating": 4.1,
-      "ratingCount": 174
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "078981ddd994611382dc81a6"
+    "statsId": "078981ddd994611382dc81a6",
+    "estimatedDownloads": 6397,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1825,15 +1421,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1410133_whimzees-dungeon-overhaul-addon.jpg",
     "downloadUrl": "mods/1410133_whimzees-dungeon-overhaul-addon_Dungeon Overhaul Addon.mcaddon",
-    "demoStats": {
-      "downloads": 235747,
-      "rating": 4.4,
-      "ratingCount": 8331
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "120df62840ce359ea238c20e"
+    "statsId": "120df62840ce359ea238c20e",
+    "estimatedDownloads": 235747,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1843,15 +1435,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1514900_white-mage-eu.jpg",
     "downloadUrl": "mods/1514900_white-mage-eu_white_mage 1.5.mcaddon",
-    "demoStats": {
-      "downloads": 711967,
-      "rating": 3.7,
-      "ratingCount": 12180
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "e0f3fa636656f29a13a86c23"
+    "statsId": "e0f3fa636656f29a13a86c23",
+    "estimatedDownloads": 711967,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1861,15 +1449,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1297892_wild-expansion.jpg",
     "downloadUrl": "mods/1297892_wild-expansion_Wild Expansion v1.0.3.mcaddon",
-    "demoStats": {
-      "downloads": 900888,
-      "rating": 4.5,
-      "ratingCount": 20858
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "b3c7dd95ae54e34863922fa3"
+    "statsId": "b3c7dd95ae54e34863922fa3",
+    "estimatedDownloads": 900888,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1879,15 +1463,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1378612_wild-generating-crops.jpg",
     "downloadUrl": "mods/1378612_wild-generating-crops_Wild Generating Crops v1.0.mcaddon",
-    "demoStats": {
-      "downloads": 870767,
-      "rating": 4.2,
-      "ratingCount": 9942
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "03b4ebce31dc684a622f5ac8"
+    "statsId": "03b4ebce31dc684a622f5ac8",
+    "estimatedDownloads": 870767,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1897,15 +1477,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1491613_wild-hoof.jpg",
     "downloadUrl": "mods/1491613_wild-hoof__ Wild Hoof 1.0.0 __1774188522142.mcaddon",
-    "demoStats": {
-      "downloads": 830053,
-      "rating": 3.6,
-      "ratingCount": 24682
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "cd9d6e52225561b96cfc3f83"
+    "statsId": "cd9d6e52225561b96cfc3f83",
+    "estimatedDownloads": 830053,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1915,15 +1491,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1597088_wild-phantoms.jpg",
     "downloadUrl": "mods/1597088_wild-phantoms_wild_phantoms_1.1.0.mcaddon",
-    "demoStats": {
-      "downloads": 895063,
-      "rating": 3.7,
-      "ratingCount": 27310
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "23269ab9ea757761eb31ee75"
+    "statsId": "23269ab9ea757761eb31ee75",
+    "estimatedDownloads": 895063,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1933,15 +1505,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1409216_wildlife-savanna.jpg",
     "downloadUrl": "mods/1409216_wildlife-savanna_wildlife §6SAVANNA.mcaddon",
-    "demoStats": {
-      "downloads": 205576,
-      "rating": 3.6,
-      "ratingCount": 7597
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "87b2c19f13ae088bf519dca8"
+    "statsId": "87b2c19f13ae088bf519dca8",
+    "estimatedDownloads": 205576,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1951,15 +1519,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1254545_willy-s-soviet-gear-add-on.jpg",
     "downloadUrl": "mods/1254545_willy-s-soviet-gear-add-on_WSG 1.5.mcaddon",
-    "demoStats": {
-      "downloads": 359934,
-      "rating": 4.9,
-      "ratingCount": 14018
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "4a524ceda6b3d654c16f0da7"
+    "statsId": "4a524ceda6b3d654c16f0da7",
+    "estimatedDownloads": 359934,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1969,15 +1533,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1346124_wind-charges-plus-ultimate-enhanced-magic-flight.jpg",
     "downloadUrl": "mods/1346124_wind-charges-plus-ultimate-enhanced-magic-flight_Wind_Charges_Plus_RP_v1.1.1.mcpack",
-    "demoStats": {
-      "downloads": 81325,
-      "rating": 3.5,
-      "ratingCount": 1409
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0cafd99971e625d6e373e4af"
+    "statsId": "0cafd99971e625d6e373e4af",
+    "estimatedDownloads": 81325,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -1987,15 +1547,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1422038_wind-chimes.jpg",
     "downloadUrl": "mods/1422038_wind-chimes_Wind Chimes BP 1.0.0.mcaddon",
-    "demoStats": {
-      "downloads": 830984,
-      "rating": 4.3,
-      "ratingCount": 25292
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9cc44c20ff8db9e00f6260d8"
+    "statsId": "9cc44c20ff8db9e00f6260d8",
+    "estimatedDownloads": 830984,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2005,15 +1561,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1494358_windcharged.jpg",
     "downloadUrl": "mods/1494358_windcharged_windcharged.mcpack",
-    "demoStats": {
-      "downloads": 6517,
-      "rating": 4.6,
-      "ratingCount": 115
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "2709c90c9d37efb20cc55ab1"
+    "statsId": "2709c90c9d37efb20cc55ab1",
+    "estimatedDownloads": 6517,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2023,15 +1575,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1364378_windmills-decoration.jpg",
     "downloadUrl": "mods/1364378_windmills-decoration_WINDMILL DECO - 1.1.mcaddon",
-    "demoStats": {
-      "downloads": 895642,
-      "rating": 3.6,
-      "ratingCount": 20243
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "129baf4fe91c7e33abfbd48e"
+    "statsId": "129baf4fe91c7e33abfbd48e",
+    "estimatedDownloads": 895642,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2041,15 +1589,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1515882_wings-rings.jpg",
     "downloadUrl": "mods/1515882_wings-rings_Rings Wings V0.2-1.mcaddon",
-    "demoStats": {
-      "downloads": 674345,
-      "rating": 3.9,
-      "ratingCount": 28956
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "98bd768da1736b472f948f40"
+    "statsId": "98bd768da1736b472f948f40",
+    "estimatedDownloads": 674345,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2059,15 +1603,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1582504_wings-flight-and-glide-terraria-accessories.jpg",
     "downloadUrl": "mods/1582504_wings-flight-and-glide-terraria-accessories_wings-v1.1.0.mcaddon",
-    "demoStats": {
-      "downloads": 585313,
-      "rating": 4.3,
-      "ratingCount": 17383
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "cff22efc71c18b7edcdbe84c"
+    "statsId": "cff22efc71c18b7edcdbe84c",
+    "estimatedDownloads": 585313,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2077,15 +1617,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1401086_winter-additions.jpg",
     "downloadUrl": "mods/1401086_winter-additions_Winter Additions 1.0.0.mcaddon",
-    "demoStats": {
-      "downloads": 138157,
-      "rating": 5.0,
-      "ratingCount": 3806
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "17ffdeb0765cf9193d82bf0e"
+    "statsId": "17ffdeb0765cf9193d82bf0e",
+    "estimatedDownloads": 138157,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2095,15 +1631,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1413804_winter-wonderlands.jpg",
     "downloadUrl": "mods/1413804_winter-wonderlands_winter_wonderlands_1.5_RP.mcpack",
-    "demoStats": {
-      "downloads": 960722,
-      "rating": 4.3,
-      "ratingCount": 15427
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6e73c16b7a25f97a8eea7e3f"
+    "statsId": "6e73c16b7a25f97a8eea7e3f",
+    "estimatedDownloads": 960722,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2113,15 +1645,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1291598_winter-zombie-apocalypse-v1.jpg",
     "downloadUrl": "mods/1291598_winter-zombie-apocalypse-v1_WinterZ.mcaddon",
-    "demoStats": {
-      "downloads": 299765,
-      "rating": 3.6,
-      "ratingCount": 11931
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "4414d666c2a0ae9ec8e78c6d"
+    "statsId": "4414d666c2a0ae9ec8e78c6d",
+    "estimatedDownloads": 299765,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2131,15 +1659,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1403819_wintery-biomes.jpg",
     "downloadUrl": "mods/1403819_wintery-biomes_Wintery Biomes.mcaddon",
-    "demoStats": {
-      "downloads": 377389,
-      "rating": 4.1,
-      "ratingCount": 9128
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1a22cda4e67274aff2dc6b9d"
+    "statsId": "1a22cda4e67274aff2dc6b9d",
+    "estimatedDownloads": 377389,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2149,15 +1673,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1357138_wireless-hopper-addon.jpg",
     "downloadUrl": "mods/1357138_wireless-hopper-addon_✦ Wirless Hopper ⟦v2.5⟧ (BH) ▸⟦ACHIEVEMENT FRIENDLY⟧.mcaddon",
-    "demoStats": {
-      "downloads": 719846,
-      "rating": 3.8,
-      "ratingCount": 6065
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9d7c35a79cfe5875c7e858d8"
+    "statsId": "9d7c35a79cfe5875c7e858d8",
+    "estimatedDownloads": 719846,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2167,15 +1687,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1489088_wireless-storage-by-dustveyn.jpg",
     "downloadUrl": "mods/1489088_wireless-storage-by-dustveyn_Wireless Storage (Official!) - by DustVeyn_.mcaddon",
-    "demoStats": {
-      "downloads": 881325,
-      "rating": 4.2,
-      "ratingCount": 23189
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f7b457e8175e6507d97d8d91"
+    "statsId": "f7b457e8175e6507d97d8d91",
+    "estimatedDownloads": 881325,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2185,15 +1701,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1523356_wishing-well-dynamic-loot-generator.jpg",
     "downloadUrl": "mods/1523356_wishing-well-dynamic-loot-generator_Wishing Well.mcpack",
-    "demoStats": {
-      "downloads": 678922,
-      "rating": 4.8,
-      "ratingCount": 15443
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "99add7348f935e4b281dc7e6"
+    "statsId": "99add7348f935e4b281dc7e6",
+    "estimatedDownloads": 678922,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2203,15 +1715,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1586360_wisp-smp.jpg",
     "downloadUrl": "mods/1586360_wisp-smp_Wisp_SMP v4.1.mcaddon",
-    "demoStats": {
-      "downloads": 393453,
-      "rating": 4.8,
-      "ratingCount": 16696
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "af89026ca9d9d7e0941c2b4e"
+    "statsId": "af89026ca9d9d7e0941c2b4e",
+    "estimatedDownloads": 393453,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2221,15 +1729,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1315820_witherarmor-custom-scythe.jpg",
     "downloadUrl": "mods/1315820_witherarmor-custom-scythe_RP1.5.mcpack",
-    "demoStats": {
-      "downloads": 174439,
-      "rating": 3.6,
-      "ratingCount": 7258
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0374d37e059480d030ee22ea"
+    "statsId": "0374d37e059480d030ee22ea",
+    "estimatedDownloads": 174439,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2239,15 +1743,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1387230_wither-expansion.jpg",
     "downloadUrl": "mods/1387230_wither-expansion_WITHER EXPANSION [v2.0].mcaddon",
-    "demoStats": {
-      "downloads": 447088,
-      "rating": 3.9,
-      "ratingCount": 6974
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9888b2c6616e45e4eca39f85"
+    "statsId": "9888b2c6616e45e4eca39f85",
+    "estimatedDownloads": 447088,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2257,15 +1757,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1270218_wither-lag-remover.jpg",
     "downloadUrl": "mods/1270218_wither-lag-remover_WitherNoLag.zip.mcaddon",
-    "demoStats": {
-      "downloads": 338573,
-      "rating": 3.5,
-      "ratingCount": 4246
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1375ad6f59fac6b3edfd3714"
+    "statsId": "1375ad6f59fac6b3edfd3714",
+    "estimatedDownloads": 338573,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2275,15 +1771,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1604452_wither-relic.jpg",
     "downloadUrl": "mods/1604452_wither-relic_Wither Catalyst Relic.mcaddon",
-    "demoStats": {
-      "downloads": 503807,
-      "rating": 4.6,
-      "ratingCount": 13019
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "de6e947c0fe272e6347b29f6"
+    "statsId": "de6e947c0fe272e6347b29f6",
+    "estimatedDownloads": 503807,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2293,15 +1785,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WitherStormAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WitherStormAddon.mcaddon",
-    "demoStats": {
-      "downloads": 294298,
-      "rating": 4.3,
-      "ratingCount": 6397
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9238831aa4c67e9c2c473c11"
+    "statsId": "9238831aa4c67e9c2c473c11",
+    "estimatedDownloads": 294298,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2311,15 +1799,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WitherStormV3.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WitherStormV3.mcaddon",
-    "demoStats": {
-      "downloads": 876239,
-      "rating": 3.7,
-      "ratingCount": 31651
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "85a95d44b7785956b74d508b"
+    "statsId": "85a95d44b7785956b74d508b",
+    "estimatedDownloads": 876239,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2329,15 +1813,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1633034_witheredworld.jpg",
     "downloadUrl": "mods/1633034_witheredworld_Withered World Add-On (v1).mcaddon",
-    "demoStats": {
-      "downloads": 105406,
-      "rating": 3.6,
-      "ratingCount": 3846
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f0c6a5f1e3768ff9bf27a4e7"
+    "statsId": "f0c6a5f1e3768ff9bf27a4e7",
+    "estimatedDownloads": 105406,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2347,15 +1827,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1615699_witherzilla-the-titans.jpg",
     "downloadUrl": "mods/1615699_witherzilla-the-titans_Witherzilla !.mcaddon",
-    "demoStats": {
-      "downloads": 763141,
-      "rating": 4.6,
-      "ratingCount": 11797
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "98a2e16b4f0659f5003f3b1d"
+    "statsId": "98a2e16b4f0659f5003f3b1d",
+    "estimatedDownloads": 763141,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2365,15 +1841,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WizardsAddonV7.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WizardsAddonV7.mcaddon",
-    "demoStats": {
-      "downloads": 100926,
-      "rating": 4.3,
-      "ratingCount": 1499
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0881034cc98bf6214945310d"
+    "statsId": "0881034cc98bf6214945310d",
+    "estimatedDownloads": 100926,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2383,15 +1855,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1427604_wizards-and-magic.jpg",
     "downloadUrl": "mods/1427604_wizards-and-magic_Wizards and Magic[26.30+].mcaddon",
-    "demoStats": {
-      "downloads": 352560,
-      "rating": 4.2,
-      "ratingCount": 3084
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c7c45a8d07784b40df0f1bd4"
+    "statsId": "c7c45a8d07784b40df0f1bd4",
+    "estimatedDownloads": 352560,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2401,15 +1869,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WolfArmorAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WolfArmorAddon.mcaddon",
-    "demoStats": {
-      "downloads": 327236,
-      "rating": 3.6,
-      "ratingCount": 6046
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ea3649f9cf209a4927907050"
+    "statsId": "ea3649f9cf209a4927907050",
+    "estimatedDownloads": 327236,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2419,15 +1883,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WolfArmor12Addon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WolfArmor12Addon.mcaddon",
-    "demoStats": {
-      "downloads": 51272,
-      "rating": 3.8,
-      "ratingCount": 684
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "d8991dacc92c97f6c20a353f"
+    "statsId": "d8991dacc92c97f6c20a353f",
+    "estimatedDownloads": 51272,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2437,15 +1897,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WolfArmor112addon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WolfArmor112addon.mcaddon",
-    "demoStats": {
-      "downloads": 105150,
-      "rating": 4.7,
-      "ratingCount": 1225
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "5586146c9d8ae5f83e4a0bf0"
+    "statsId": "5586146c9d8ae5f83e4a0bf0",
+    "estimatedDownloads": 105150,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2455,15 +1911,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1240265_wolf-expansion.jpg",
     "downloadUrl": "mods/1240265_wolf-expansion_WolfExpansion v0.21.mcaddon",
-    "demoStats": {
-      "downloads": 160888,
-      "rating": 4.0,
-      "ratingCount": 2122
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "197edc4baa560bd20462c0b6"
+    "statsId": "197edc4baa560bd20462c0b6",
+    "estimatedDownloads": 160888,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2473,15 +1925,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1539074_wolf-expansion-me.jpg",
     "downloadUrl": "mods/1539074_wolf-expansion-me_wolf expansion 1.0 bp.mcpack",
-    "demoStats": {
-      "downloads": 961261,
-      "rating": 3.7,
-      "ratingCount": 13882
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "e3663a600310239d1cb64986"
+    "statsId": "e3663a600310239d1cb64986",
+    "estimatedDownloads": 961261,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2491,15 +1939,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1561253_wolf-revive.jpg",
     "downloadUrl": "mods/1561253_wolf-revive_Wolf Revive.mcaddon",
-    "demoStats": {
-      "downloads": 330587,
-      "rating": 4.3,
-      "ratingCount": 8838
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a4ea85a56ecd1a2e93c3dfc1"
+    "statsId": "a4ea85a56ecd1a2e93c3dfc1",
+    "estimatedDownloads": 330587,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2509,15 +1953,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WolfArmorNetherite.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WolfArmorNetherite.mcaddon",
-    "demoStats": {
-      "downloads": 293352,
-      "rating": 4.2,
-      "ratingCount": 5291
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "e917e17c484c3bb6c92819f3"
+    "statsId": "e917e17c484c3bb6c92819f3",
+    "estimatedDownloads": 293352,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2527,15 +1967,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1600156_wolfx-engine.jpg",
     "downloadUrl": "mods/1600156_wolfx-engine_wolfx_engine 1.3.mcpack",
-    "demoStats": {
-      "downloads": 401333,
-      "rating": 3.7,
-      "ratingCount": 15469
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "b9e0f3e108de5c232fff225b"
+    "statsId": "b9e0f3e108de5c232fff225b",
+    "estimatedDownloads": 401333,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2545,15 +1981,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1218105_wonderblocks.jpg",
     "downloadUrl": "mods/1218105_wonderblocks_Wonderblocks 1.1.2.mcaddon",
-    "demoStats": {
-      "downloads": 95131,
-      "rating": 4.6,
-      "ratingCount": 3939
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a78a35fefee1348bdb8647a6"
+    "statsId": "a78a35fefee1348bdb8647a6",
+    "estimatedDownloads": 95131,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2563,15 +1995,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1247665_wood-cutter.jpg",
     "downloadUrl": "mods/1247665_wood-cutter_WOOD CUTTER.mcaddon",
-    "demoStats": {
-      "downloads": 751152,
-      "rating": 3.9,
-      "ratingCount": 8193
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "13a732933a75f176749cd4ea"
+    "statsId": "13a732933a75f176749cd4ea",
+    "estimatedDownloads": 751152,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2581,15 +2009,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1284068_wood-cutter-pack-1.jpg",
     "downloadUrl": "mods/1284068_wood-cutter-pack-1_Woodcutter (v1.9.2).mcaddon",
-    "demoStats": {
-      "downloads": 89636,
-      "rating": 4.4,
-      "ratingCount": 994
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9f91d4114cd4f36291c6439c"
+    "statsId": "9f91d4114cd4f36291c6439c",
+    "estimatedDownloads": 89636,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2599,15 +2023,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WoodenPlane.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WoodenPlane.mcaddon",
-    "demoStats": {
-      "downloads": 593849,
-      "rating": 4.3,
-      "ratingCount": 5392
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "e9c05ddff59e1bbceb96ae1b"
+    "statsId": "e9c05ddff59e1bbceb96ae1b",
+    "estimatedDownloads": 593849,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2617,15 +2037,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1516245_wooden-troll-armor.jpg",
     "downloadUrl": "mods/1516245_wooden-troll-armor_Wooden Troll Armor.mcaddon",
-    "demoStats": {
-      "downloads": 520405,
-      "rating": 3.9,
-      "ratingCount": 10959
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a0b868e8bb774595da5a21dc"
+    "statsId": "a0b868e8bb774595da5a21dc",
+    "estimatedDownloads": 520405,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2635,15 +2051,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1544545_wool-plus.jpg",
     "downloadUrl": "mods/1544545_wool-plus_Wool Plus BP.mcaddon",
-    "demoStats": {
-      "downloads": 198684,
-      "rating": 3.9,
-      "ratingCount": 6395
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1fe44433efdec31ca2509796"
+    "statsId": "1fe44433efdec31ca2509796",
+    "estimatedDownloads": 198684,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2653,15 +2065,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1599200_world-builder-addons.jpg",
     "downloadUrl": "mods/1599200_world-builder-addons_World_Builder.mcpack",
-    "demoStats": {
-      "downloads": 352023,
-      "rating": 4.6,
-      "ratingCount": 6314
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "4a0a7816ed5052c23645ccb3"
+    "statsId": "4a0a7816ed5052c23645ccb3",
+    "estimatedDownloads": 352023,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2671,15 +2079,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1623634_world-copies-everything.jpg",
     "downloadUrl": "mods/1623634_world-copies-everything_WorldCopiesEverything_v1.0.0_RELEASE.mcpack",
-    "demoStats": {
-      "downloads": 725525,
-      "rating": 4.7,
-      "ratingCount": 18887
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "053282e5b7c936070fcec3e2"
+    "statsId": "053282e5b7c936070fcec3e2",
+    "estimatedDownloads": 725525,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2689,15 +2093,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WorldEditBrush.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WorldEditBrush.mcaddon",
-    "demoStats": {
-      "downloads": 858086,
-      "rating": 3.8,
-      "ratingCount": 13504
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "807e0b96e681da649040ecfc"
+    "statsId": "807e0b96e681da649040ecfc",
+    "estimatedDownloads": 858086,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2707,15 +2107,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1492656_world-of-conflict-wwii-paratroopers-update-beta.jpg",
     "downloadUrl": "mods/1492656_world-of-conflict-wwii-paratroopers-update-beta_World_of_Conflict_MERGED.mcaddon",
-    "demoStats": {
-      "downloads": 165965,
-      "rating": 3.5,
-      "ratingCount": 6454
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "acdaab2709e0e919ac2c619b"
+    "statsId": "acdaab2709e0e919ac2c619b",
+    "estimatedDownloads": 165965,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2725,15 +2121,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1423325_world-of-curses.jpg",
     "downloadUrl": "mods/1423325_world-of-curses_WOCChosoUpdate.mcaddon",
-    "demoStats": {
-      "downloads": 836905,
-      "rating": 4.4,
-      "ratingCount": 27176
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "bf588439ae05eee662985e74"
+    "statsId": "bf588439ae05eee662985e74",
+    "estimatedDownloads": 836905,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2743,15 +2135,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1594377_world-rules-editor.jpg",
     "downloadUrl": "mods/1594377_world-rules-editor_World_Rules_Editor.mcpack",
-    "demoStats": {
-      "downloads": 283093,
-      "rating": 4.7,
-      "ratingCount": 12249
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c3d4fb0805d7faac3baaad43"
+    "statsId": "c3d4fb0805d7faac3baaad43",
+    "estimatedDownloads": 283093,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2761,15 +2149,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1416875_world-shift-dynamic-events-achievements-friendly.jpg",
     "downloadUrl": "mods/1416875_world-shift-dynamic-events-achievements-friendly_World Shift Dynamic Events [ v2.4 ].mcaddon",
-    "demoStats": {
-      "downloads": 870682,
-      "rating": 4.2,
-      "ratingCount": 29414
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "da8175624f45c84b4063f4d1"
+    "statsId": "da8175624f45c84b4063f4d1",
+    "estimatedDownloads": 870682,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2779,15 +2163,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1396813_world-tracker-notifies-you-when-you-enter-a-biome.jpg",
     "downloadUrl": "mods/1396813_world-tracker-notifies-you-when-you-enter-a-biome_World Locator Add-on.mcaddon",
-    "demoStats": {
-      "downloads": 456165,
-      "rating": 3.8,
-      "ratingCount": 15789
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9af0517ae81f80c7d23d05cc"
+    "statsId": "9af0517ae81f80c7d23d05cc",
+    "estimatedDownloads": 456165,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2797,15 +2177,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1595448_world-utilities-voxen.jpg",
     "downloadUrl": "mods/1595448_world-utilities-voxen_World_Utilities.mcaddon",
-    "demoStats": {
-      "downloads": 513968,
-      "rating": 4.3,
-      "ratingCount": 20534
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "05a25299afec719e211d5434"
+    "statsId": "05a25299afec719e211d5434",
+    "estimatedDownloads": 513968,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2815,15 +2191,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WorldWar2AddonSJ.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WorldWar2AddonSJ.mcaddon",
-    "demoStats": {
-      "downloads": 714868,
-      "rating": 3.9,
-      "ratingCount": 19485
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ddc3ca45fa7cd5d5d319d3c5"
+    "statsId": "ddc3ca45fa7cd5d5d319d3c5",
+    "estimatedDownloads": 714868,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2833,15 +2205,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1331297_world-zombie-new-dawn.jpg",
     "downloadUrl": "mods/1331297_world-zombie-new-dawn_WorldZombiV6.mcaddon",
-    "demoStats": {
-      "downloads": 408173,
-      "rating": 4.2,
-      "ratingCount": 12809
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f900e80c86420d90d370e59c"
+    "statsId": "f900e80c86420d90d370e59c",
+    "estimatedDownloads": 408173,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2851,15 +2219,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1346679_worlds-fury.jpg",
     "downloadUrl": "mods/1346679_worlds-fury_World's Fury.mcpack",
-    "demoStats": {
-      "downloads": 600123,
-      "rating": 4.9,
-      "ratingCount": 17694
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c5afb91d55377bd252e00869"
+    "statsId": "c5afb91d55377bd252e00869",
+    "estimatedDownloads": 600123,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2869,15 +2233,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WorldborderAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WorldborderAddon.mcaddon",
-    "demoStats": {
-      "downloads": 533572,
-      "rating": 4.2,
-      "ratingCount": 7773
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "bd7af74d47be461a635a864f"
+    "statsId": "bd7af74d47be461a635a864f",
+    "estimatedDownloads": 533572,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2887,15 +2247,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/Worldborderv11Addon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/Worldborderv11Addon.mcaddon",
-    "demoStats": {
-      "downloads": 138932,
-      "rating": 4.3,
-      "ratingCount": 6190
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1c629b86bf2dbbfbbf183376"
+    "statsId": "1c629b86bf2dbbfbbf183376",
+    "estimatedDownloads": 138932,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2905,15 +2261,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1269567_world-edit-add-on.jpg",
     "downloadUrl": "mods/1269567_world-edit-add-on_[BP] WorldEdit v1.7 By BONY162.mcpack",
-    "demoStats": {
-      "downloads": 166972,
-      "rating": 4.1,
-      "ratingCount": 6154
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "fcf84dad33e04447639c95d8"
+    "statsId": "fcf84dad33e04447639c95d8",
+    "estimatedDownloads": 166972,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2923,15 +2275,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/WorldEditForBEBedrockEdition.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/WorldEditForBEBedrockEdition.mcaddon",
-    "demoStats": {
-      "downloads": 218138,
-      "rating": 4.0,
-      "ratingCount": 2241
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c642e669a6e676c4f2d43d8a"
+    "statsId": "c642e669a6e676c4f2d43d8a",
+    "estimatedDownloads": 218138,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2941,15 +2289,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1190956_worldedit-be-addon.jpg",
     "downloadUrl": "mods/1190956_worldedit-be-addon_WorldEdit_0.10.4.mcaddon",
-    "demoStats": {
-      "downloads": 401134,
-      "rating": 4.2,
-      "ratingCount": 16689
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "7cd4b68916183ba0191dd209"
+    "statsId": "7cd4b68916183ba0191dd209",
+    "estimatedDownloads": 401134,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2959,15 +2303,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1445094_would-you-rather.jpg",
     "downloadUrl": "mods/1445094_would-you-rather_Would You Rather Mystery Update.mcpack",
-    "demoStats": {
-      "downloads": 21936,
-      "rating": 4.8,
-      "ratingCount": 960
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "64042b1d5a91313de55316eb"
+    "statsId": "64042b1d5a91313de55316eb",
+    "estimatedDownloads": 21936,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2977,15 +2317,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1614105_woxis-paxels.jpg",
     "downloadUrl": "mods/1614105_woxis-paxels_003.mcaddon",
-    "demoStats": {
-      "downloads": 652180,
-      "rating": 4.1,
-      "ratingCount": 17897
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "555b6c4e55c32d2beaaf38ac"
+    "statsId": "555b6c4e55c32d2beaaf38ac",
+    "estimatedDownloads": 652180,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -2995,15 +2331,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1495646_wrapanchor.jpg",
     "downloadUrl": "mods/1495646_wrapanchor_Wrap Anchor Bh v1.2 [𝐀𝐂𝐇𝐈𝐄𝐕𝐄𝐌𝐄𝐍𝐓𝐒 𝐅𝐑𝐈𝐄𝐍𝐃𝐋𝐘].mcaddon",
-    "demoStats": {
-      "downloads": 837781,
-      "rating": 3.8,
-      "ratingCount": 35963
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "962ab2d7e016d9f6151025bb"
+    "statsId": "962ab2d7e016d9f6151025bb",
+    "estimatedDownloads": 837781,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3013,15 +2345,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1394133_wrath-of-the-raiders-village-and-pillage-update-v2.jpg",
     "downloadUrl": "mods/1394133_wrath-of-the-raiders-village-and-pillage-update-v2_Wrath_of_the_Raiders_v1.1.mcaddon",
-    "demoStats": {
-      "downloads": 631744,
-      "rating": 4.3,
-      "ratingCount": 24618
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0f7e4ef915280824fa6f40bd"
+    "statsId": "0f7e4ef915280824fa6f40bd",
+    "estimatedDownloads": 631744,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3031,15 +2359,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1630332_x-man-module.jpg",
     "downloadUrl": "mods/1630332_x-man-module_x_gen_0_41.mcaddon",
-    "demoStats": {
-      "downloads": 518694,
-      "rating": 4.5,
-      "ratingCount": 20560
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "b3c04d0a89a3c6df0a8204d0"
+    "statsId": "b3c04d0a89a3c6df0a8204d0",
+    "estimatedDownloads": 518694,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3049,15 +2373,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1568798_x-tale-craft.jpg",
     "downloadUrl": "mods/1568798_x-tale-craft_x tale craft 1.1.mcpack",
-    "demoStats": {
-      "downloads": 403815,
-      "rating": 4.0,
-      "ratingCount": 15287
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c4a165ac2d37a8909fbd8e0b"
+    "statsId": "c4a165ac2d37a8909fbd8e0b",
+    "estimatedDownloads": 403815,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3067,15 +2387,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1588520_x-ray-pickaxe-achivement-friendly.jpg",
     "downloadUrl": "mods/1588520_x-ray-pickaxe-achivement-friendly_X-ray_PickaxeV2.mcaddon",
-    "demoStats": {
-      "downloads": 841095,
-      "rating": 4.6,
-      "ratingCount": 22575
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f2787ad577d52465bce87d76"
+    "statsId": "f2787ad577d52465bce87d76",
+    "estimatedDownloads": 841095,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3085,15 +2401,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1322094_x-ray-outline-latest-version.jpg",
     "downloadUrl": "mods/1322094_x-ray-outline-latest-version_X-Ray Ultimate 1.26.mcpack",
-    "demoStats": {
-      "downloads": 975136,
-      "rating": 4.2,
-      "ratingCount": 39537
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "15451aed221183ca29bed8b0"
+    "statsId": "15451aed221183ca29bed8b0",
+    "estimatedDownloads": 975136,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3103,15 +2415,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1518397_x-ray-with-night-vision-achievements-friendly.jpg",
     "downloadUrl": "mods/1518397_x-ray-with-night-vision-achievements-friendly_X-Ray_with_Night_Vision [Achievement Friendly]_v1.3.mcaddon",
-    "demoStats": {
-      "downloads": 445976,
-      "rating": 4.5,
-      "ratingCount": 8595
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "af5668f9752a75d8426a273d"
+    "statsId": "af5668f9752a75d8426a273d",
+    "estimatedDownloads": 445976,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3121,15 +2429,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1485764_x-ray-with-nv.jpg",
     "downloadUrl": "mods/1485764_x-ray-with-nv_xray_with_night_vision _(rp).mcpack",
-    "demoStats": {
-      "downloads": 571527,
-      "rating": 4.7,
-      "ratingCount": 10918
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "cd68f4e3f3af7237f5e6673f"
+    "statsId": "cd68f4e3f3af7237f5e6673f",
+    "estimatedDownloads": 571527,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3139,15 +2443,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1402918_xadurgie-entity-xaier-addon-terror.jpg",
     "downloadUrl": "mods/1402918_xadurgie-entity-xaier-addon-terror_xadurgieBP.mcaddon",
-    "demoStats": {
-      "downloads": 253780,
-      "rating": 4.4,
-      "ratingCount": 4371
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "723c6452de4706e58351c549"
+    "statsId": "723c6452de4706e58351c549",
+    "estimatedDownloads": 253780,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3157,15 +2457,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1421665_xaiers-apocalyptic-cities.jpg",
     "downloadUrl": "mods/1421665_xaiers-apocalyptic-cities_Resource_citiesv0.3.mcaddon",
-    "demoStats": {
-      "downloads": 323067,
-      "rating": 4.6,
-      "ratingCount": 7677
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "b831e9c28c770b9d1a7c9ac0"
+    "statsId": "b831e9c28c770b9d1a7c9ac0",
+    "estimatedDownloads": 323067,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3175,15 +2471,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1315043_wrenches.jpg",
     "downloadUrl": "mods/1315043_wrenches_Wrenches.mcaddon",
-    "demoStats": {
-      "downloads": 520311,
-      "rating": 3.8,
-      "ratingCount": 22792
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "807466fd40a28f650c8d4cfc"
+    "statsId": "807466fd40a28f650c8d4cfc",
+    "estimatedDownloads": 520311,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3193,15 +2485,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1324734_xcore.jpg",
     "downloadUrl": "mods/1324734_xcore_xCore-[v1.8.5].mcaddon",
-    "demoStats": {
-      "downloads": 712542,
-      "rating": 4.1,
-      "ratingCount": 9562
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "444213245a184f1f2cfb9154"
+    "statsId": "444213245a184f1f2cfb9154",
+    "estimatedDownloads": 712542,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3211,15 +2499,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1585556_xcritical-damage.jpg",
     "downloadUrl": "mods/1585556_xcritical-damage_xCritical-[v1.0.5].mcaddon",
-    "demoStats": {
-      "downloads": 400528,
-      "rating": 4.7,
-      "ratingCount": 14018
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8aee0f83c9703faebf6fe017"
+    "statsId": "8aee0f83c9703faebf6fe017",
+    "estimatedDownloads": 400528,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3229,15 +2513,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1585564_xdamage-indicators.jpg",
     "downloadUrl": "mods/1585564_xdamage-indicators_xIndicators-[v1.2].mcaddon",
-    "demoStats": {
-      "downloads": 343648,
-      "rating": 4.3,
-      "ratingCount": 13626
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "7b661e69af795ced5e4bf4fd"
+    "statsId": "7b661e69af795ced5e4bf4fd",
+    "estimatedDownloads": 343648,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3247,15 +2527,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1243595_xdeath-certificate.jpg",
     "downloadUrl": "mods/1243595_xdeath-certificate_xDeath-Certificate-[v1.4.5].mcaddon",
-    "demoStats": {
-      "downloads": 43228,
-      "rating": 4.3,
-      "ratingCount": 1659
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1b1c6b3da619615cd81be81a"
+    "statsId": "1b1c6b3da619615cd81be81a",
+    "estimatedDownloads": 43228,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3265,15 +2541,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1598074_xdummdumm.jpg",
     "downloadUrl": "mods/1598074_xdummdumm_xDummDumm-[v1.0].mcaddon",
-    "demoStats": {
-      "downloads": 585057,
-      "rating": 4.5,
-      "ratingCount": 16673
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "2f304ab2f0a48c24a660a66c"
+    "statsId": "2f304ab2f0a48c24a660a66c",
+    "estimatedDownloads": 585057,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3283,15 +2555,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1366014_xenocraft-the-return.jpg",
     "downloadUrl": "mods/1366014_xenocraft-the-return_Xenocraft Hivewars Update.mcaddon",
-    "demoStats": {
-      "downloads": 204401,
-      "rating": 4.3,
-      "ratingCount": 1849
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6f10f1285a033e60432f7f81"
+    "statsId": "6f10f1285a033e60432f7f81",
+    "estimatedDownloads": 204401,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3301,15 +2569,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/XenosBetterFishingAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/XenosBetterFishingAddon.mcaddon",
-    "demoStats": {
-      "downloads": 888464,
-      "rating": 4.6,
-      "ratingCount": 20312
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a07b389bf033025b1913c451"
+    "statsId": "a07b389bf033025b1913c451",
+    "estimatedDownloads": 888464,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3319,15 +2583,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1439344_xezhacks.jpg",
     "downloadUrl": "mods/1439344_xezhacks_XezHacks.mcaddon",
-    "demoStats": {
-      "downloads": 96337,
-      "rating": 4.0,
-      "ratingCount": 3226
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "5c4b7d6484daea5a7b264e60"
+    "statsId": "5c4b7d6484daea5a7b264e60",
+    "estimatedDownloads": 96337,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3337,15 +2597,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1249054_xhardercore-climate-conditions.jpg",
     "downloadUrl": "mods/1249054_xhardercore-climate-conditions_xConditions-[v1.5.5].mcaddon",
-    "demoStats": {
-      "downloads": 969721,
-      "rating": 4.2,
-      "ratingCount": 41416
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "e97f13ad33d9876127b474c6"
+    "statsId": "e97f13ad33d9876127b474c6",
+    "estimatedDownloads": 969721,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3355,15 +2611,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1458098_xhardercore-enhanced-mobs.jpg",
     "downloadUrl": "mods/1458098_xhardercore-enhanced-mobs_xEnhancedMobs-[v1.2.5].mcaddon",
-    "demoStats": {
-      "downloads": 875740,
-      "rating": 4.5,
-      "ratingCount": 14094
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "faf33685b8fdcaac0fe93d96"
+    "statsId": "faf33685b8fdcaac0fe93d96",
+    "estimatedDownloads": 875740,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3373,15 +2625,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1238306_xhardercore-hydration.jpg",
     "downloadUrl": "mods/1238306_xhardercore-hydration_xHydration-[v1.9.5].mcaddon",
-    "demoStats": {
-      "downloads": 480108,
-      "rating": 4.5,
-      "ratingCount": 15478
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "01521da2588bd1971eca4b4b"
+    "statsId": "01521da2588bd1971eca4b4b",
+    "estimatedDownloads": 480108,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3391,15 +2639,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1475502_xhardercore-stamina.jpg",
     "downloadUrl": "mods/1475502_xhardercore-stamina_xStamina-[v1.1.5].mcaddon",
-    "demoStats": {
-      "downloads": 361158,
-      "rating": 4.1,
-      "ratingCount": 7379
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1e082a9b8cdc82d9b374b190"
+    "statsId": "1e082a9b8cdc82d9b374b190",
+    "estimatedDownloads": 361158,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3409,15 +2653,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1321567_xjava-regeneration.jpg",
     "downloadUrl": "mods/1321567_xjava-regeneration_xJavaRegeneration-[v1.5].mcaddon",
-    "demoStats": {
-      "downloads": 212077,
-      "rating": 3.8,
-      "ratingCount": 3038
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "25e4042f1dcb6c5abb2e9163"
+    "statsId": "25e4042f1dcb6c5abb2e9163",
+    "estimatedDownloads": 212077,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3427,15 +2667,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/XMGunsAddon40.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/XMGunsAddon40.mcaddon",
-    "demoStats": {
-      "downloads": 181584,
-      "rating": 3.7,
-      "ratingCount": 4993
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "3c841b65268333b02275eebe"
+    "statsId": "3c841b65268333b02275eebe",
+    "estimatedDownloads": 181584,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3445,15 +2681,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/XMGunsAddon60.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/XMGunsAddon60.mcaddon",
-    "demoStats": {
-      "downloads": 392752,
-      "rating": 4.3,
-      "ratingCount": 16999
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "45ffcfefee6703905671a712"
+    "statsId": "45ffcfefee6703905671a712",
+    "estimatedDownloads": 392752,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3463,15 +2695,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1163911_xp-loot-magnet-pro.jpg",
     "downloadUrl": "mods/1163911_xp-loot-magnet-pro_Minecraft XP LOOT MAGNET PRO By DtA_MC.mcpack",
-    "demoStats": {
-      "downloads": 549007,
-      "rating": 4.4,
-      "ratingCount": 13890
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "dee4b837d4a79c2cbf1e76ef"
+    "statsId": "dee4b837d4a79c2cbf1e76ef",
+    "estimatedDownloads": 549007,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3481,15 +2709,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1619088_xp-item-magnet-by-ei.jpg",
     "downloadUrl": "mods/1619088_xp-item-magnet-by-ei_xp + item magnet 1.mcpack",
-    "demoStats": {
-      "downloads": 983831,
-      "rating": 3.7,
-      "ratingCount": 40534
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "afcc1c8fd044b9f65a1ee209"
+    "statsId": "afcc1c8fd044b9f65a1ee209",
+    "estimatedDownloads": 983831,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3499,15 +2723,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1373362_xp-bank.jpg",
     "downloadUrl": "mods/1373362_xp-bank_XP Bank [1.6].mcaddon",
-    "demoStats": {
-      "downloads": 628499,
-      "rating": 3.8,
-      "ratingCount": 11379
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ceb29db76adec1c56858bf8a"
+    "statsId": "ceb29db76adec1c56858bf8a",
+    "estimatedDownloads": 628499,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3517,15 +2737,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1511529_xp-bar-mending.jpg",
     "downloadUrl": "mods/1511529_xp-bar-mending_XpBarMending.mcpack",
-    "demoStats": {
-      "downloads": 552426,
-      "rating": 4.4,
-      "ratingCount": 10123
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "5f139440a16f5d70303dc4dc"
+    "statsId": "5f139440a16f5d70303dc4dc",
+    "estimatedDownloads": 552426,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3535,15 +2751,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1432925_xp-booster-bed-studio.jpg",
     "downloadUrl": "mods/1432925_xp-booster-bed-studio_XP BOOSTER 1.8.mcpack",
-    "demoStats": {
-      "downloads": 487171,
-      "rating": 3.7,
-      "ratingCount": 16679
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ec3fa5fed11115caac0386a2"
+    "statsId": "ec3fa5fed11115caac0386a2",
+    "estimatedDownloads": 487171,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3553,15 +2765,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1482211_xp-bottle-secure-level-banking.jpg",
     "downloadUrl": "mods/1482211_xp-bottle-secure-level-banking_XP_Bottle.mcpack",
-    "demoStats": {
-      "downloads": 282578,
-      "rating": 3.9,
-      "ratingCount": 9733
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "fd438fdd5de0e2b4fbafd700"
+    "statsId": "fd438fdd5de0e2b4fbafd700",
+    "estimatedDownloads": 282578,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3571,15 +2779,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1429763_xp-clumper.jpg",
     "downloadUrl": "mods/1429763_xp-clumper_XP Clumper.mcaddon",
-    "demoStats": {
-      "downloads": 566731,
-      "rating": 4.8,
-      "ratingCount": 8296
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f77f65f68afc959f20fc8077"
+    "statsId": "f77f65f68afc959f20fc8077",
+    "estimatedDownloads": 566731,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3589,15 +2793,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1590760_xp-crops.jpg",
     "downloadUrl": "mods/1590760_xp-crops_XP_Crops.mcaddon",
-    "demoStats": {
-      "downloads": 453605,
-      "rating": 4.2,
-      "ratingCount": 14481
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "e7648861160b6494d1afffbd"
+    "statsId": "e7648861160b6494d1afffbd",
+    "estimatedDownloads": 453605,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3607,15 +2807,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1536721_xp-expansion.jpg",
     "downloadUrl": "mods/1536721_xp-expansion_XP Expansion (V0.04).mcaddon",
-    "demoStats": {
-      "downloads": 280666,
-      "rating": 3.7,
-      "ratingCount": 3195
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "7febb559eae5f9bcb2883821"
+    "statsId": "7febb559eae5f9bcb2883821",
+    "estimatedDownloads": 280666,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3625,15 +2821,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1610043_xp-magnet-eu.jpg",
     "downloadUrl": "mods/1610043_xp-magnet-eu_xp magnet 1.0.mcpack",
-    "demoStats": {
-      "downloads": 395467,
-      "rating": 4.6,
-      "ratingCount": 14360
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "dc17caf808f28dd80c68d134"
+    "statsId": "dc17caf808f28dd80c68d134",
+    "estimatedDownloads": 395467,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3643,15 +2835,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1607290_xp-per-minute.jpg",
     "downloadUrl": "mods/1607290_xp-per-minute_XP-PER-MINUTE.mcaddon",
-    "demoStats": {
-      "downloads": 814296,
-      "rating": 3.8,
-      "ratingCount": 12768
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "d397674ffe316ddb59ee15e5"
+    "statsId": "d397674ffe316ddb59ee15e5",
+    "estimatedDownloads": 814296,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3661,15 +2849,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/XPStorageAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/XPStorageAddon.mcaddon",
-    "demoStats": {
-      "downloads": 443170,
-      "rating": 4.0,
-      "ratingCount": 5197
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "95563789e8b53fc7d07bc80f"
+    "statsId": "95563789e8b53fc7d07bc80f",
+    "estimatedDownloads": 443170,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3679,15 +2863,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/XPStorageAddonV5.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/XPStorageAddonV5.mcaddon",
-    "demoStats": {
-      "downloads": 924286,
-      "rating": 4.0,
-      "ratingCount": 17739
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6b1b3be513b05bdf02eb3ecd"
+    "statsId": "6b1b3be513b05bdf02eb3ecd",
+    "estimatedDownloads": 924286,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3697,15 +2877,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1509253_xp-storage-easy-way-to-save-xp-trust-me.jpg",
     "downloadUrl": "mods/1509253_xp-storage-easy-way-to-save-xp-trust-me_✦ Xp Storage ⟦v1⟧ (BH) ▸⟦ACHIEVEMENT FRIENDLY⟧.mcaddon",
-    "demoStats": {
-      "downloads": 809023,
-      "rating": 4.1,
-      "ratingCount": 28001
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a5b62d77036090e38fe7014f"
+    "statsId": "a5b62d77036090e38fe7014f",
+    "estimatedDownloads": 809023,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3715,15 +2891,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1166872_xp-storage-fws.jpg",
     "downloadUrl": "mods/1166872_xp-storage-fws_XP Storage (V0.1.1).mcaddon",
-    "demoStats": {
-      "downloads": 55875,
-      "rating": 4.2,
-      "ratingCount": 2133
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a54e0d8404dd8d49a328ce8e"
+    "statsId": "a54e0d8404dd8d49a328ce8e",
+    "estimatedDownloads": 55875,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3733,15 +2905,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1553192_xp-survival.jpg",
     "downloadUrl": "mods/1553192_xp-survival_Xp Survival.mcaddon",
-    "demoStats": {
-      "downloads": 200986,
-      "rating": 4.2,
-      "ratingCount": 1662
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0f2fc8996661f2d929cf81b6"
+    "statsId": "0f2fc8996661f2d929cf81b6",
+    "estimatedDownloads": 200986,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3751,15 +2919,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1400367_xp-tome-add-on.jpg",
     "downloadUrl": "mods/1400367_xp-tome-add-on_XP Tome.mcaddon",
-    "demoStats": {
-      "downloads": 438730,
-      "rating": 4.6,
-      "ratingCount": 14897
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "2084517503f12692c89d8c9e"
+    "statsId": "2084517503f12692c89d8c9e",
+    "estimatedDownloads": 438730,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3769,15 +2933,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1073315_xp-tome-addon.jpg",
     "downloadUrl": "mods/1073315_xp-tome-addon_XP Tome Addon (26.1) v1.9.0.mcaddon",
-    "demoStats": {
-      "downloads": 995786,
-      "rating": 4.4,
-      "ratingCount": 32690
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8112398d9b1d0acb254be697"
+    "statsId": "8112398d9b1d0acb254be697",
+    "estimatedDownloads": 995786,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3787,15 +2947,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1603650_xp-tome-experience-storage.jpg",
     "downloadUrl": "mods/1603650_xp-tome-experience-storage_xp-tome-v1.0.0.mcaddon",
-    "demoStats": {
-      "downloads": 303622,
-      "rating": 3.7,
-      "ratingCount": 6255
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a3dd6af1b8642c003d783fca"
+    "statsId": "a3dd6af1b8642c003d783fca",
+    "estimatedDownloads": 303622,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3805,15 +2961,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1318551_xp-vaults.jpg",
     "downloadUrl": "mods/1318551_xp-vaults_Xp Vault.mcaddon",
-    "demoStats": {
-      "downloads": 973274,
-      "rating": 4.5,
-      "ratingCount": 30531
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "644f6fc4d2620b7ff0936860"
+    "statsId": "644f6fc4d2620b7ff0936860",
+    "estimatedDownloads": 973274,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3823,15 +2975,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1455845_xp-experience-storage.jpg",
     "downloadUrl": "mods/1455845_xp-experience-storage_Xp storage 0.1 RP.mcpack",
-    "demoStats": {
-      "downloads": 470881,
-      "rating": 4.4,
-      "ratingCount": 17785
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "26feb0171f47d4f3f803cc05"
+    "statsId": "26feb0171f47d4f3f803cc05",
+    "estimatedDownloads": 470881,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3841,15 +2989,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1598066_xrandom-respawn.jpg",
     "downloadUrl": "mods/1598066_xrandom-respawn_xRaspawn-[v1.1].mcaddon",
-    "demoStats": {
-      "downloads": 291139,
-      "rating": 3.6,
-      "ratingCount": 2635
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8777256f97dafa586fbc663b"
+    "statsId": "8777256f97dafa586fbc663b",
+    "estimatedDownloads": 291139,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3859,15 +3003,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1508323_x-ray-glow-mod-achievements-proof.jpg",
     "downloadUrl": "mods/1508323_x-ray-glow-mod-achievements-proof_X ray Glow Mod v1.mcaddon",
-    "demoStats": {
-      "downloads": 648019,
-      "rating": 4.5,
-      "ratingCount": 21611
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0939cb4342aa2b69427af753"
+    "statsId": "0939cb4342aa2b69427af753",
+    "estimatedDownloads": 648019,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3877,15 +3017,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1250084_xtra-blocks-add-on.jpg",
     "downloadUrl": "mods/1250084_xtra-blocks-add-on_Xtra Blocks Addon!.mcaddon",
-    "demoStats": {
-      "downloads": 70243,
-      "rating": 3.7,
-      "ratingCount": 2001
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c56d2895af82eeac8c2db64d"
+    "statsId": "c56d2895af82eeac8c2db64d",
+    "estimatedDownloads": 70243,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3895,15 +3031,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1291444_xvisuals.jpg",
     "downloadUrl": "mods/1291444_xvisuals_xVisual-PX-[v1.2].mcaddon",
-    "demoStats": {
-      "downloads": 108936,
-      "rating": 3.9,
-      "ratingCount": 2851
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9034885a30bc778e408f2d11"
+    "statsId": "9034885a30bc778e408f2d11",
+    "estimatedDownloads": 108936,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3913,15 +3045,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/yBiomesCraftAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/yBiomesCraftAddon.mcaddon",
-    "demoStats": {
-      "downloads": 530849,
-      "rating": 4.7,
-      "ratingCount": 8515
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "931015c6c0da9cfd57ef43e4"
+    "statsId": "931015c6c0da9cfd57ef43e4",
+    "estimatedDownloads": 530849,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3931,15 +3059,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/yCreaturesAddonV200.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/yCreaturesAddonV200.mcaddon",
-    "demoStats": {
-      "downloads": 874655,
-      "rating": 3.8,
-      "ratingCount": 17135
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c1604bea7eb99c310c542bde"
+    "statsId": "c1604bea7eb99c310c542bde",
+    "estimatedDownloads": 874655,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3949,15 +3073,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/yCreatures105vAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/yCreatures105vAddon.mcaddon",
-    "demoStats": {
-      "downloads": 757419,
-      "rating": 4.7,
-      "ratingCount": 33604
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "71659a073b5fe3a0e518a6bc"
+    "statsId": "71659a073b5fe3a0e518a6bc",
+    "estimatedDownloads": 757419,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3967,15 +3087,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/yCreaturesV201.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/yCreaturesV201.mcaddon",
-    "demoStats": {
-      "downloads": 755482,
-      "rating": 3.5,
-      "ratingCount": 8628
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "520f66fafdc194e0b63d67c5"
+    "statsId": "520f66fafdc194e0b63d67c5",
+    "estimatedDownloads": 755482,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -3985,15 +3101,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1463453_yet-another-miraculous-addon.jpg",
     "downloadUrl": "mods/1463453_yet-another-miraculous-addon_YetAnotherMiraculousAddon0.5.2.mcaddon",
-    "demoStats": {
-      "downloads": 943844,
-      "rating": 3.9,
-      "ratingCount": 41941
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "bed09ba1bfcd271ae88a433e"
+    "statsId": "bed09ba1bfcd271ae88a433e",
+    "estimatedDownloads": 943844,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4003,15 +3115,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1621787_yatta.jpg",
     "downloadUrl": "mods/1621787_yatta_Yet Another Tiered Tools Add-on.mcaddon",
-    "demoStats": {
-      "downloads": 592753,
-      "rating": 4.1,
-      "ratingCount": 13063
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ea7a9948e98b31d647deee7e"
+    "statsId": "ea7a9948e98b31d647deee7e",
+    "estimatedDownloads": 592753,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4021,15 +3129,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/yFantasy101Addon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/yFantasy101Addon.mcaddon",
-    "demoStats": {
-      "downloads": 604339,
-      "rating": 3.6,
-      "ratingCount": 9473
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "d74017ecac35920c9b4c55f5"
+    "statsId": "d74017ecac35920c9b4c55f5",
+    "estimatedDownloads": 604339,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4039,15 +3143,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/yFantasyUAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/yFantasyUAddon.mcaddon",
-    "demoStats": {
-      "downloads": 634851,
-      "rating": 4.1,
-      "ratingCount": 11064
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "2347512d15fe0262b3a32443"
+    "statsId": "2347512d15fe0262b3a32443",
+    "estimatedDownloads": 634851,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4057,15 +3157,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/yFarmCraftAddonV103.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/yFarmCraftAddonV103.mcaddon",
-    "demoStats": {
-      "downloads": 390294,
-      "rating": 4.9,
-      "ratingCount": 3178
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "44f2803d037f8e00b064acf2"
+    "statsId": "44f2803d037f8e00b064acf2",
+    "estimatedDownloads": 390294,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4075,15 +3171,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1553528_ygp-last-location-die-addon.jpg",
     "downloadUrl": "mods/1553528_ygp-last-location-die-addon_YGP_Last_location_Die_mod.mcpack",
-    "demoStats": {
-      "downloads": 751986,
-      "rating": 4.3,
-      "ratingCount": 32182
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "5eaeeef3dadfd7b6941b633c"
+    "statsId": "5eaeeef3dadfd7b6941b633c",
+    "estimatedDownloads": 751986,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4093,15 +3185,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1588842_ygp-minecraft-but-trees-give-op-items.jpg",
     "downloadUrl": "mods/1588842_ygp-minecraft-but-trees-give-op-items_YGP-TreesGiveOPItems.mcpack",
-    "demoStats": {
-      "downloads": 753986,
-      "rating": 4.6,
-      "ratingCount": 6230
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6bf5309628e98e5ad4bf52d6"
+    "statsId": "6bf5309628e98e5ad4bf52d6",
+    "estimatedDownloads": 753986,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4111,15 +3199,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1624154_yogmagica.jpg",
     "downloadUrl": "mods/1624154_yogmagica_YogMagica-0.1.0.mcaddon",
-    "demoStats": {
-      "downloads": 262653,
-      "rating": 4.2,
-      "ratingCount": 2603
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "13809a17d3f0f6ed9d356877"
+    "statsId": "13809a17d3f0f6ed9d356877",
+    "estimatedDownloads": 262653,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4129,15 +3213,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1303385_yoshi-resort-addon.jpg",
     "downloadUrl": "mods/1303385_yoshi-resort-addon_Yoshi Resort Addon Behaviours.mcaddon",
-    "demoStats": {
-      "downloads": 421240,
-      "rating": 3.7,
-      "ratingCount": 8416
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "252c4ce8e1bfe4a0966538c8"
+    "statsId": "252c4ce8e1bfe4a0966538c8",
+    "estimatedDownloads": 421240,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4147,15 +3227,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1366495_you-are-a-terrible-person.jpg",
     "downloadUrl": "mods/1366495_you-are-a-terrible-person_You are a terrible person v1.0.0.mcaddon",
-    "demoStats": {
-      "downloads": 189809,
-      "rating": 3.6,
-      "ratingCount": 6892
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c76fae507eda6a979af77334"
+    "statsId": "c76fae507eda6a979af77334",
+    "estimatedDownloads": 189809,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4165,15 +3241,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1588495_you-cant-touch-grass.jpg",
     "downloadUrl": "mods/1588495_you-cant-touch-grass_Minecraft-But-You-Cant-Touch-Grass.mcaddon",
-    "demoStats": {
-      "downloads": 116552,
-      "rating": 4.2,
-      "ratingCount": 3486
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "24fe82486413e055fdd9e910"
+    "statsId": "24fe82486413e055fdd9e910",
+    "estimatedDownloads": 116552,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4183,15 +3255,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1609898_you-get-every-block-you-look-at.jpg",
     "downloadUrl": "mods/1609898_you-get-every-block-you-look-at_You Get Every Block You Look At 1.1.0.mcpack",
-    "demoStats": {
-      "downloads": 81360,
-      "rating": 4.0,
-      "ratingCount": 847
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "dd92363bc57c5575ffd805b0"
+    "statsId": "dd92363bc57c5575ffd805b0",
+    "estimatedDownloads": 81360,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4201,15 +3269,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1634433_your-friend-verity.jpg",
     "downloadUrl": "mods/1634433_your-friend-verity_verityV1.1.mcaddon",
-    "demoStats": {
-      "downloads": 778624,
-      "rating": 4.7,
-      "ratingCount": 8826
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "5f47149a97550010ff58c605"
+    "statsId": "5f47149a97550010ff58c605",
+    "estimatedDownloads": 778624,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4219,15 +3283,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1435989_yourfriendtorocat.jpg",
     "downloadUrl": "mods/1435989_yourfriendtorocat_YourFriendToroCatV1.1.mcaddon",
-    "demoStats": {
-      "downloads": 877066,
-      "rating": 4.0,
-      "ratingCount": 11892
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "b908ecef47a11b4c79d68d71"
+    "statsId": "b908ecef47a11b4c79d68d71",
+    "estimatedDownloads": 877066,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4237,15 +3297,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1466641_youtube-play-button-addon.jpg",
     "downloadUrl": "mods/1466641_youtube-play-button-addon_YouTube Play Button Addon v1.0.2.mcaddon",
-    "demoStats": {
-      "downloads": 988926,
-      "rating": 4.4,
-      "ratingCount": 22764
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "62c02e4407f31a7548490965"
+    "statsId": "62c02e4407f31a7548490965",
+    "estimatedDownloads": 988926,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4255,15 +3311,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1606565_youtuber-heads.jpg",
     "downloadUrl": "mods/1606565_youtuber-heads_YouTuber heads.mcaddon",
-    "demoStats": {
-      "downloads": 458081,
-      "rating": 3.9,
-      "ratingCount": 14189
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8b45612a3af30dbe5cd44745"
+    "statsId": "8b45612a3af30dbe5cd44745",
+    "estimatedDownloads": 458081,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4273,15 +3325,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1541726_youtuber-messages-achievement-friendly.jpg",
     "downloadUrl": "mods/1541726_youtuber-messages-achievement-friendly_YouTuber Messages 2.0.6.mcpack",
-    "demoStats": {
-      "downloads": 455784,
-      "rating": 4.5,
-      "ratingCount": 5229
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "56cf125c327b0654fa0fbc5d"
+    "statsId": "56cf125c327b0654fa0fbc5d",
+    "estimatedDownloads": 455784,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4291,15 +3339,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1544019_youtuber-plushies-fanmade-unofficial.jpg",
     "downloadUrl": "mods/1544019_youtuber-plushies-fanmade-unofficial_Youtuber plushies V.0.3.mcaddon",
-    "demoStats": {
-      "downloads": 918041,
-      "rating": 4.2,
-      "ratingCount": 10608
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "62c0740f9f992fa98d55da74"
+    "statsId": "62c0740f9f992fa98d55da74",
+    "estimatedDownloads": 918041,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4309,15 +3353,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/yStructuresAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/yStructuresAddon.mcaddon",
-    "demoStats": {
-      "downloads": 58300,
-      "rating": 4.4,
-      "ratingCount": 1263
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "60f2e817486e845ea535879f"
+    "statsId": "60f2e817486e845ea535879f",
+    "estimatedDownloads": 58300,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4327,15 +3367,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1270265_z-origins.jpg",
     "downloadUrl": "mods/1270265_z-origins_ZORIGINS MAIN V10.1.13.mcaddon",
-    "demoStats": {
-      "downloads": 618620,
-      "rating": 3.9,
-      "ratingCount": 23780
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "37327e2de4ac30f62a8697d4"
+    "statsId": "37327e2de4ac30f62a8697d4",
+    "estimatedDownloads": 618620,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4345,15 +3381,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/ZafiroAddonV35.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/ZafiroAddonV35.mcaddon",
-    "demoStats": {
-      "downloads": 495110,
-      "rating": 4.2,
-      "ratingCount": 17345
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "8b4b538563c562c85152f8e3"
+    "statsId": "8b4b538563c562c85152f8e3",
+    "estimatedDownloads": 495110,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4363,15 +3395,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/ZafiroV2Addon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/ZafiroV2Addon.mcaddon",
-    "demoStats": {
-      "downloads": 442951,
-      "rating": 4.6,
-      "ratingCount": 16423
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "54ff6b106851941c911e9ea1"
+    "statsId": "54ff6b106851941c911e9ea1",
+    "estimatedDownloads": 442951,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4381,15 +3409,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/ZafiroV3Addon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/ZafiroV3Addon.mcaddon",
-    "demoStats": {
-      "downloads": 220738,
-      "rating": 3.6,
-      "ratingCount": 5562
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "a69756648aa6e11b77ff4ff4"
+    "statsId": "a69756648aa6e11b77ff4ff4",
+    "estimatedDownloads": 220738,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4399,15 +3423,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1105589_zc-graves-stone.jpg",
     "downloadUrl": "mods/1105589_zc-graves-stone_Grave4.9.5.mcaddon",
-    "demoStats": {
-      "downloads": 592776,
-      "rating": 4.7,
-      "ratingCount": 13615
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "e79decb6c89430abceebbf78"
+    "statsId": "e79decb6c89430abceebbf78",
+    "estimatedDownloads": 592776,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4417,15 +3437,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1165518_zc-mob-catcher.jpg",
     "downloadUrl": "mods/1165518_zc-mob-catcher_mcatcher3.6.mcaddon",
-    "demoStats": {
-      "downloads": 270817,
-      "rating": 4.5,
-      "ratingCount": 4417
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "d5da3330069f6cff494b85c4"
+    "statsId": "d5da3330069f6cff494b85c4",
+    "estimatedDownloads": 270817,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4435,15 +3451,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1229993_zc-modpack.jpg",
     "downloadUrl": "mods/1229993_zc-modpack_ZCModpack7.4.8.mcaddon",
-    "demoStats": {
-      "downloads": 120234,
-      "rating": 3.7,
-      "ratingCount": 5039
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ac74b46a839d4583998d27d3"
+    "statsId": "ac74b46a839d4583998d27d3",
+    "estimatedDownloads": 120234,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4453,15 +3465,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1160974_scamera.jpg",
     "downloadUrl": "mods/1160974_scamera_ZMCamera.4.0.mcaddon",
-    "demoStats": {
-      "downloads": 535898,
-      "rating": 4.1,
-      "ratingCount": 7857
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "aac1addc99ad0cd89dc4b8ae"
+    "statsId": "aac1addc99ad0cd89dc4b8ae",
+    "estimatedDownloads": 535898,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4471,15 +3479,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1404345_zcmchest.jpg",
     "downloadUrl": "mods/1404345_zcmchest_ZCMchest3.2.5.mcaddon",
-    "demoStats": {
-      "downloads": 141330,
-      "rating": 3.8,
-      "ratingCount": 3893
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "16d061860c21e0418d5cbbc4"
+    "statsId": "16d061860c21e0418d5cbbc4",
+    "estimatedDownloads": 141330,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4489,15 +3493,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1402876_zcskyfactory.jpg",
     "downloadUrl": "mods/1402876_zcskyfactory_ZCSkyFModpack3.3.mcaddon",
-    "demoStats": {
-      "downloads": 695130,
-      "rating": 3.6,
-      "ratingCount": 26352
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "b2a5a9e3099dfc0d991bae09"
+    "statsId": "b2a5a9e3099dfc0d991bae09",
+    "estimatedDownloads": 695130,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4507,15 +3507,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1427709_zstoragenet.jpg",
     "downloadUrl": "mods/1427709_zstoragenet_ZStorageNet.1.9.8.mcaddon",
-    "demoStats": {
-      "downloads": 306988,
-      "rating": 4.2,
-      "ratingCount": 4814
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "379fdf28483b4073768320a7"
+    "statsId": "379fdf28483b4073768320a7",
+    "estimatedDownloads": 306988,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4525,15 +3521,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1557849_zelda-gossip-stone.jpg",
     "downloadUrl": "mods/1557849_zelda-gossip-stone_Gossip Stones.mcaddon",
-    "demoStats": {
-      "downloads": 395671,
-      "rating": 4.4,
-      "ratingCount": 5007
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "7ba77ebecc8e01b9e9dcdc6f"
+    "statsId": "7ba77ebecc8e01b9e9dcdc6f",
+    "estimatedDownloads": 395671,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4543,15 +3535,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1536792_zelda-redead.jpg",
     "downloadUrl": "mods/1536792_zelda-redead_REDEAD_3.0.mcaddon",
-    "demoStats": {
-      "downloads": 887243,
-      "rating": 5.0,
-      "ratingCount": 31947
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "dbd8040a376de09bc441f909"
+    "statsId": "dbd8040a376de09bc441f909",
+    "estimatedDownloads": 887243,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4561,15 +3549,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1440472_zenn-rpg-fantasy-v1-5-vol-2-beta.jpg",
     "downloadUrl": "mods/1440472_zenn-rpg-fantasy-v1-5-vol-2-beta_ZeNn RPG Fantasy V1.5 Vol.2 (Beta).mcaddon",
-    "demoStats": {
-      "downloads": 37832,
-      "rating": 4.5,
-      "ratingCount": 1201
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0dbf432641a778b6fc5177cf"
+    "statsId": "0dbf432641a778b6fc5177cf",
+    "estimatedDownloads": 37832,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4579,15 +3563,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1628015_zenxveda-auto-totem.jpg",
     "downloadUrl": "mods/1628015_zenxveda-auto-totem_ZenXveda_AutoTotem_Pro_v1.0.1.mcpack",
-    "demoStats": {
-      "downloads": 754274,
-      "rating": 4.1,
-      "ratingCount": 13534
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "16f5348c765639d382e45165"
+    "statsId": "16f5348c765639d382e45165",
+    "estimatedDownloads": 754274,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4597,15 +3577,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1591064_zenxvedas-dynamic-lights.jpg",
     "downloadUrl": "mods/1591064_zenxvedas-dynamic-lights_ZenXveda_DynamicLight_Pro.mcaddon",
-    "demoStats": {
-      "downloads": 13521,
-      "rating": 4.9,
-      "ratingCount": 434
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ee54edd124c74e8c4670e6b1"
+    "statsId": "ee54edd124c74e8c4670e6b1",
+    "estimatedDownloads": 13521,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4615,15 +3591,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1444035_zephyr-fps-boost-zc.jpg",
     "downloadUrl": "mods/1444035_zephyr-fps-boost-zc_Zephyr FPS Boost 2.1 bp.mcpack",
-    "demoStats": {
-      "downloads": 904229,
-      "rating": 3.6,
-      "ratingCount": 35657
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ece832337a98372ccf37acea"
+    "statsId": "ece832337a98372ccf37acea",
+    "estimatedDownloads": 904229,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4633,15 +3605,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1444043_zephyr-gun-zc.jpg",
     "downloadUrl": "mods/1444043_zephyr-gun-zc_Zephyr Gun 1.11 bp.mcpack",
-    "demoStats": {
-      "downloads": 314247,
-      "rating": 4.1,
-      "ratingCount": 13973
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9e45cd6eb4ede470613d5c3d"
+    "statsId": "9e45cd6eb4ede470613d5c3d",
+    "estimatedDownloads": 314247,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4651,15 +3619,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1451142_simple-health-indicator-zcraft.jpg",
     "downloadUrl": "mods/1451142_simple-health-indicator-zcraft_Zephyr Health Indicator 1.8.mcpack",
-    "demoStats": {
-      "downloads": 531480,
-      "rating": 4.5,
-      "ratingCount": 22015
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9ad1963efa44b74812d7ba03"
+    "statsId": "9ad1963efa44b74812d7ba03",
+    "estimatedDownloads": 531480,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4669,15 +3633,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1565338_zero-xp-anvil.jpg",
     "downloadUrl": "mods/1565338_zero-xp-anvil_anvil_1_5_0.mcpack",
-    "demoStats": {
-      "downloads": 936999,
-      "rating": 3.5,
-      "ratingCount": 36106
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "5a062ba74f2b22bf693e5ec1"
+    "statsId": "5a062ba74f2b22bf693e5ec1",
+    "estimatedDownloads": 936999,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4687,15 +3647,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1274600_zip-swing.jpg",
     "downloadUrl": "mods/1274600_zip-swing_zip_n_swing_v1.2.mcpack",
-    "demoStats": {
-      "downloads": 58912,
-      "rating": 3.7,
-      "ratingCount": 2139
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f7d9d3e88acdee442a932055"
+    "statsId": "f7d9d3e88acdee442a932055",
+    "estimatedDownloads": 58912,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4705,15 +3661,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1563637_zombie-apocalyps-mcpe.jpg",
     "downloadUrl": "mods/1563637_zombie-apocalyps-mcpe_Zombie_Apocalypse_FleetMC_2.mcaddon",
-    "demoStats": {
-      "downloads": 175118,
-      "rating": 3.5,
-      "ratingCount": 6343
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9f719887e1c324f79ddc56c7"
+    "statsId": "9f719887e1c324f79ddc56c7",
+    "estimatedDownloads": 175118,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4723,15 +3675,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1406708_zombie-apocalypse-game-hunter.jpg",
     "downloadUrl": "mods/1406708_zombie-apocalypse-game-hunter_gh_zombie_apocalypse 1.07.mcaddon",
-    "demoStats": {
-      "downloads": 700823,
-      "rating": 4.7,
-      "ratingCount": 14392
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f8c8e2180d67e75452947118"
+    "statsId": "f8c8e2180d67e75452947118",
+    "estimatedDownloads": 700823,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4741,15 +3689,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1368211_zombie-apocalypse-mode-by-howard.jpg",
     "downloadUrl": "mods/1368211_zombie-apocalypse-mode-by-howard_zombie_apocalypse_mode 1.1.5 bp.mcpack",
-    "demoStats": {
-      "downloads": 745765,
-      "rating": 4.5,
-      "ratingCount": 16775
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6530878b71e5d9e71a24bde2"
+    "statsId": "6530878b71e5d9e71a24bde2",
+    "estimatedDownloads": 745765,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4759,15 +3703,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1620398_zombie-brute-summonable-zombie-miniboss.jpg",
     "downloadUrl": "mods/1620398_zombie-brute-summonable-zombie-miniboss_zombie-brute-v1.0.0.mcaddon",
-    "demoStats": {
-      "downloads": 200026,
-      "rating": 4.0,
-      "ratingCount": 7110
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "44b2e4c4969aebbb5820ae21"
+    "statsId": "44b2e4c4969aebbb5820ae21",
+    "estimatedDownloads": 200026,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4777,15 +3717,11 @@
     "extension": ".mcworld",
     "imageUrl": "mods/1381948_zombie-crisis-100-days-survival.jpg",
     "downloadUrl": "mods/1381948_zombie-crisis-100-days-survival_Zombie 100 Day Crisis.mcworld",
-    "demoStats": {
-      "downloads": 505107,
-      "rating": 4.9,
-      "ratingCount": 17358
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c63bdb8724e5dfb5a21edf00"
+    "statsId": "c63bdb8724e5dfb5a21edf00",
+    "estimatedDownloads": 505107,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4795,15 +3731,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1462230_zombie-expansion-me.jpg",
     "downloadUrl": "mods/1462230_zombie-expansion-me_zombie expansion (me) 1.9 bp.mcpack",
-    "demoStats": {
-      "downloads": 401864,
-      "rating": 4.7,
-      "ratingCount": 5634
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c03c7cc723f3920e1fdd78ab"
+    "statsId": "c03c7cc723f3920e1fdd78ab",
+    "estimatedDownloads": 401864,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4813,15 +3745,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1612527_zombie-horde.jpg",
     "downloadUrl": "mods/1612527_zombie-horde_Zombie Horde 1.0.mcpack",
-    "demoStats": {
-      "downloads": 351883,
-      "rating": 4.5,
-      "ratingCount": 5267
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c91dbdb12c34d018c3aad139"
+    "statsId": "c91dbdb12c34d018c3aad139",
+    "estimatedDownloads": 351883,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4831,15 +3759,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1553427_zombie-knight.jpg",
     "downloadUrl": "mods/1553427_zombie-knight_zombie knight 1.3.mcaddon",
-    "demoStats": {
-      "downloads": 660348,
-      "rating": 4.4,
-      "ratingCount": 21785
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "dc3a54e686e0ff1dad8a638f"
+    "statsId": "dc3a54e686e0ff1dad8a638f",
+    "estimatedDownloads": 660348,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4849,15 +3773,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1407851_zombie-mask.jpg",
     "downloadUrl": "mods/1407851_zombie-mask_Zombie Mask by Daniye - v1.0.1.mcaddon",
-    "demoStats": {
-      "downloads": 351563,
-      "rating": 4.7,
-      "ratingCount": 7471
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6f3a36b075b72c64c8f9c420"
+    "statsId": "6f3a36b075b72c64c8f9c420",
+    "estimatedDownloads": 351563,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4867,15 +3787,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/ZombiePigmanAddon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/ZombiePigmanAddon.mcaddon",
-    "demoStats": {
-      "downloads": 93194,
-      "rating": 3.9,
-      "ratingCount": 1581
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "707f2fb08f5105619fa2e86c"
+    "statsId": "707f2fb08f5105619fa2e86c",
+    "estimatedDownloads": 93194,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4885,15 +3801,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/ZombiePlayer2Addon.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/ZombiePlayer2Addon.mcaddon",
-    "demoStats": {
-      "downloads": 483790,
-      "rating": 3.6,
-      "ratingCount": 21515
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ae455bffef93412a9c19ad19"
+    "statsId": "ae455bffef93412a9c19ad19",
+    "estimatedDownloads": 483790,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4903,15 +3815,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1540220_zombiehard.jpg",
     "downloadUrl": "mods/1540220_zombiehard_ZombieHard.mcaddon",
-    "demoStats": {
-      "downloads": 248143,
-      "rating": 4.8,
-      "ratingCount": 4654
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "95107614ded0702508adde84"
+    "statsId": "95107614ded0702508adde84",
+    "estimatedDownloads": 248143,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4921,15 +3829,11 @@
     "extension": ".mcaddon",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/mods/ZoomBehavior.jpg",
     "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-mods-v1/ZoomBehavior.mcaddon",
-    "demoStats": {
-      "downloads": 634194,
-      "rating": 4.0,
-      "ratingCount": 22454
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "fe943f3212d11908c0baaa90"
+    "statsId": "fe943f3212d11908c0baaa90",
+    "estimatedDownloads": 634194,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4939,15 +3843,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1485310_zoom-now-easy-to-use.jpg",
     "downloadUrl": "mods/1485310_zoom-now-easy-to-use_ZoomNow.mcpack",
-    "demoStats": {
-      "downloads": 979551,
-      "rating": 4.1,
-      "ratingCount": 18769
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "752a59bfa0b696c1b14513b4"
+    "statsId": "752a59bfa0b696c1b14513b4",
+    "estimatedDownloads": 979551,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4957,15 +3857,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1535366_zoomlens-bedrock-port.jpg",
     "downloadUrl": "mods/1535366_zoomlens-bedrock-port_ZoomLens v1.1.mcaddon",
-    "demoStats": {
-      "downloads": 472951,
-      "rating": 4.3,
-      "ratingCount": 6536
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "fd5ab35636e70f3f80d4f2e3"
+    "statsId": "fd5ab35636e70f3f80d4f2e3",
+    "estimatedDownloads": 472951,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4975,15 +3871,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1625455_non-natural-disasters.jpg",
     "downloadUrl": "mods/1625455_non-natural-disasters_Download Rp to Work DisastersBP.mcpack",
-    "demoStats": {
-      "downloads": 877483,
-      "rating": 4.4,
-      "ratingCount": 7098
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0521a0d876aa944a13da2e2e"
+    "statsId": "0521a0d876aa944a13da2e2e",
+    "estimatedDownloads": 877483,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -4993,15 +3885,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1630221_eon-structures.jpg",
     "downloadUrl": "mods/1630221_eon-structures_Æon_Structures_v1.0.0.mcaddon",
-    "demoStats": {
-      "downloads": 699279,
-      "rating": 4.4,
-      "ratingCount": 18131
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "4e63d34aaa4c5cf912308ac3"
+    "statsId": "4e63d34aaa4c5cf912308ac3",
+    "estimatedDownloads": 699279,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5011,15 +3899,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1624862_silk-touch-logic.jpg",
     "downloadUrl": "mods/1624862_silk-touch-logic_Silk Touch Logic v1.0.mcpack",
-    "demoStats": {
-      "downloads": 427774,
-      "rating": 4.3,
-      "ratingCount": 19208
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "789ff50fd840ff0cdb00e9f5"
+    "statsId": "789ff50fd840ff0cdb00e9f5",
+    "estimatedDownloads": 427774,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5029,15 +3913,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1525594_chornobyl-survival-rpg.jpg",
     "downloadUrl": "mods/1525594_chornobyl-survival-rpg_Chornobyl_Survival_RPG_v1_1_0.mcaddon",
-    "demoStats": {
-      "downloads": 153850,
-      "rating": 4.3,
-      "ratingCount": 4885
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "4d8e8f5ad1d32267daeb8f0e"
+    "statsId": "4d8e8f5ad1d32267daeb8f0e",
+    "estimatedDownloads": 153850,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5047,15 +3927,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1348588_hellocrafty-hello-kitty-friends.jpg",
     "downloadUrl": "mods/1348588_hellocrafty-hello-kitty-friends_Hello crafty v1.1.mcaddon",
-    "demoStats": {
-      "downloads": 904538,
-      "rating": 4.6,
-      "ratingCount": 36779
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "3c64537c68b6381edcc08e30"
+    "statsId": "3c64537c68b6381edcc08e30",
+    "estimatedDownloads": 904538,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5065,15 +3941,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1361906_luzma-boost-optimizer-for-bedrock-mcpe-bedrock.jpg",
     "downloadUrl": "mods/1361906_luzma-boost-optimizer-for-bedrock-mcpe-bedrock_Luzma Boost 2.2.mcaddon",
-    "demoStats": {
-      "downloads": 574393,
-      "rating": 4.2,
-      "ratingCount": 22880
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "07c9416dada42eb1bc831a3f"
+    "statsId": "07c9416dada42eb1bc831a3f",
+    "estimatedDownloads": 574393,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5083,15 +3955,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1504534_build-editor.jpg",
     "downloadUrl": "mods/1504534_build-editor_Better Edit Add-on.mcaddon",
-    "demoStats": {
-      "downloads": 93295,
-      "rating": 4.1,
-      "ratingCount": 3605
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6e31b2de0c4cb4abba07236d"
+    "statsId": "6e31b2de0c4cb4abba07236d",
+    "estimatedDownloads": 93295,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5101,15 +3969,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1362289_mystical-arcana-sorcery-dragons-epic-magic-mythril.jpg",
     "downloadUrl": "mods/1362289_mystical-arcana-sorcery-dragons-epic-magic-mythril_Mystical_Arcana_Sorcery_Dragons_BP_1.0.4 (1).mcaddon",
-    "demoStats": {
-      "downloads": 981980,
-      "rating": 4.3,
-      "ratingCount": 12698
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "2a2deb22d6e4d762d689cd92"
+    "statsId": "2a2deb22d6e4d762d689cd92",
+    "estimatedDownloads": 981980,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5119,15 +3983,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1577770_invisibility-particle-revealer-bakuthebuilder.jpg",
     "downloadUrl": "mods/1577770_invisibility-particle-revealer-bakuthebuilder_Visible_Invisibility.mcpack",
-    "demoStats": {
-      "downloads": 380843,
-      "rating": 4.6,
-      "ratingCount": 9330
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "be97cb657750619a4150df20"
+    "statsId": "be97cb657750619a4150df20",
+    "estimatedDownloads": 380843,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5137,15 +3997,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1298230_unusual-furniture-bedrock-edition.jpg",
     "downloadUrl": "mods/1298230_unusual-furniture-bedrock-edition_Unusual Furniture - Bedrock Edition RP V1.4.3.mcpack",
-    "demoStats": {
-      "downloads": 632642,
-      "rating": 4.2,
-      "ratingCount": 27503
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "d381cde663cddf7127d1b731"
+    "statsId": "d381cde663cddf7127d1b731",
+    "estimatedDownloads": 632642,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5155,15 +4011,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1351880_rooted-riches-ore-crops-bedrock.jpg",
     "downloadUrl": "mods/1351880_rooted-riches-ore-crops-bedrock_˚₊‧꒰ ⟡✧ ore crops ✧⟡ ꒱‧₊˚ v1.0.mcaddon",
-    "demoStats": {
-      "downloads": 833271,
-      "rating": 4.8,
-      "ratingCount": 34258
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "349d349863a7928f5f9f739b"
+    "statsId": "349d349863a7928f5f9f739b",
+    "estimatedDownloads": 833271,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5173,15 +4025,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1340362_kaminary-ro-break-addons.jpg",
     "downloadUrl": "mods/1340362_kaminary-ro-break-addons_Download Rp To Work! 1.1 Kaminary Ro Break ADDON'S BP.mcpack",
-    "demoStats": {
-      "downloads": 801229,
-      "rating": 4.8,
-      "ratingCount": 9464
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "7640e3b14223db84ce4e1996"
+    "statsId": "7640e3b14223db84ce4e1996",
+    "estimatedDownloads": 801229,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5191,15 +4039,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1412504_oberon.jpg",
     "downloadUrl": "mods/1412504_oberon_Oberon.mcaddon",
-    "demoStats": {
-      "downloads": 424737,
-      "rating": 4.3,
-      "ratingCount": 11056
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "840265008c5636e4b82ce727"
+    "statsId": "840265008c5636e4b82ce727",
+    "estimatedDownloads": 424737,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5209,15 +4053,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1466080_phobos.jpg",
     "downloadUrl": "mods/1466080_phobos_CSO Phobos Boss.mcaddon",
-    "demoStats": {
-      "downloads": 64235,
-      "rating": 3.9,
-      "ratingCount": 604
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9a7c6e613f9b9866f35c1a7f"
+    "statsId": "9a7c6e613f9b9866f35c1a7f",
+    "estimatedDownloads": 64235,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5227,15 +4067,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1361534_zombie.jpg",
     "downloadUrl": "mods/1361534_zombie_Regular Zombie.mcaddon",
-    "demoStats": {
-      "downloads": 661067,
-      "rating": 3.9,
-      "ratingCount": 10800
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "cf4ca2dcff4418d2bf3f939f"
+    "statsId": "cf4ca2dcff4418d2bf3f939f",
+    "estimatedDownloads": 661067,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5245,15 +4081,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1413175_terrorist.jpg",
     "downloadUrl": "mods/1413175_terrorist_Terrorist NPC.mcaddon",
-    "demoStats": {
-      "downloads": 18429,
-      "rating": 4.0,
-      "ratingCount": 808
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "1fb1f6fb73645de9280eef01"
+    "statsId": "1fb1f6fb73645de9280eef01",
+    "estimatedDownloads": 18429,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5263,15 +4095,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1399669_inaka-japanese-furntiture-blocks-addon.jpg",
     "downloadUrl": "mods/1399669_inaka-japanese-furntiture-blocks-addon_『INAKA』.mcaddon",
-    "demoStats": {
-      "downloads": 584230,
-      "rating": 4.0,
-      "ratingCount": 5314
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "16ad3a5b3210c2cdb909c3c3"
+    "statsId": "16ad3a5b3210c2cdb909c3c3",
+    "estimatedDownloads": 584230,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5281,15 +4109,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1236749_spanish-delight-bedrock-unofficial-port.jpg",
     "downloadUrl": "mods/1236749_spanish-delight-bedrock-unofficial-port_SpD_26.1.0.mcaddon",
-    "demoStats": {
-      "downloads": 644455,
-      "rating": 3.6,
-      "ratingCount": 17115
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "3e5e8787df756c56d1fc1fed"
+    "statsId": "3e5e8787df756c56d1fc1fed",
+    "estimatedDownloads": 644455,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5299,15 +4123,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1584811_xp-clump.jpg",
     "downloadUrl": "mods/1584811_xp-clump_XP Clump BP.mcaddon",
-    "demoStats": {
-      "downloads": 527986,
-      "rating": 4.5,
-      "ratingCount": 7382
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "f178963eef52dd7162dcfd1c"
+    "statsId": "f178963eef52dd7162dcfd1c",
+    "estimatedDownloads": 527986,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5317,15 +4137,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1519591_chunk-loader-structure-other-addon.jpg",
     "downloadUrl": "mods/1519591_chunk-loader-structure-other-addon_Chunk Loader Structure other addon BP.mcaddon",
-    "demoStats": {
-      "downloads": 451994,
-      "rating": 4.7,
-      "ratingCount": 16748
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "66523fea6253a8dca62cd860"
+    "statsId": "66523fea6253a8dca62cd860",
+    "estimatedDownloads": 451994,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5335,15 +4151,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1519453_chunk-loader-vanilla-dungeons.jpg",
     "downloadUrl": "mods/1519453_chunk-loader-vanilla-dungeons_Chunk Loader Vanilla Dungeons BP.mcaddon",
-    "demoStats": {
-      "downloads": 719606,
-      "rating": 3.5,
-      "ratingCount": 23855
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "d5ecee850d01b5e5b73c3558"
+    "statsId": "d5ecee850d01b5e5b73c3558",
+    "estimatedDownloads": 719606,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5353,15 +4165,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1519496_chunk-loader-vanilla-dungeons-sever.jpg",
     "downloadUrl": "mods/1519496_chunk-loader-vanilla-dungeons-sever_Chunk Loader Vanilla Dungeons Sever.mcaddon",
-    "demoStats": {
-      "downloads": 154649,
-      "rating": 3.7,
-      "ratingCount": 1892
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9dbf3e0b8f7db0aba89e2c6b"
+    "statsId": "9dbf3e0b8f7db0aba89e2c6b",
+    "estimatedDownloads": 154649,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5371,15 +4179,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1486691_ender-dragons-update.jpg",
     "downloadUrl": "mods/1486691_ender-dragons-update_End dragon update.mcaddon",
-    "demoStats": {
-      "downloads": 184721,
-      "rating": 3.8,
-      "ratingCount": 6537
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "bba200e5762ddb15398a70aa"
+    "statsId": "bba200e5762ddb15398a70aa",
+    "estimatedDownloads": 184721,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5389,15 +4193,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1515473_immortal.jpg",
     "downloadUrl": "mods/1515473_immortal_Immortal.mcaddon",
-    "demoStats": {
-      "downloads": 836369,
-      "rating": 4.5,
-      "ratingCount": 6722
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "198bd6bdc941f3b502332a3b"
+    "statsId": "198bd6bdc941f3b502332a3b",
+    "estimatedDownloads": 836369,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5407,15 +4207,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1264059_relic-player-animations.jpg",
     "downloadUrl": "mods/1264059_relic-player-animations_Relic player animations V1.9.5.mcaddon",
-    "demoStats": {
-      "downloads": 343677,
-      "rating": 4.2,
-      "ratingCount": 3300
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "6f9ff539a299460bbed72a9f"
+    "statsId": "6f9ff539a299460bbed72a9f",
+    "estimatedDownloads": 343677,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5425,15 +4221,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1594482_simple-chunks.jpg",
     "downloadUrl": "mods/1594482_simple-chunks_Simple Chunks.mcaddon",
-    "demoStats": {
-      "downloads": 37995,
-      "rating": 4.1,
-      "ratingCount": 1660
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "4d14462cfcf1fa2e2703ff78"
+    "statsId": "4d14462cfcf1fa2e2703ff78",
+    "estimatedDownloads": 37995,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5443,15 +4235,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1528870_terrain-landscapes-achievements-only.jpg",
     "downloadUrl": "mods/1528870_terrain-landscapes-achievements-only_Terrain landscapes Reforged.mcaddon",
-    "demoStats": {
-      "downloads": 862993,
-      "rating": 4.7,
-      "ratingCount": 19164
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "4b752f85afcc4072311da5fe"
+    "statsId": "4b752f85afcc4072311da5fe",
+    "estimatedDownloads": 862993,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5461,15 +4249,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1423699_terrain-landscapes.jpg",
     "downloadUrl": "mods/1423699_terrain-landscapes_Terrain landscapes V3.0.mcaddon",
-    "demoStats": {
-      "downloads": 798522,
-      "rating": 4.5,
-      "ratingCount": 24669
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "9fd89d3c14cdf7192c3f2202"
+    "statsId": "9fd89d3c14cdf7192c3f2202",
+    "estimatedDownloads": 798522,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5479,15 +4263,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1413097_utility-chunks.jpg",
     "downloadUrl": "mods/1413097_utility-chunks_Utility Chunks V3.0.mcaddon",
-    "demoStats": {
-      "downloads": 236011,
-      "rating": 3.7,
-      "ratingCount": 2639
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "ee5def836566206aed560563"
+    "statsId": "ee5def836566206aed560563",
+    "estimatedDownloads": 236011,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5497,15 +4277,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1419477_utility-combat-parkour.jpg",
     "downloadUrl": "mods/1419477_utility-combat-parkour_Utility Combat Parkour.mcaddon",
-    "demoStats": {
-      "downloads": 678334,
-      "rating": 3.7,
-      "ratingCount": 25683
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "645ac5aa2b4425eff9be5e01"
+    "statsId": "645ac5aa2b4425eff9be5e01",
+    "estimatedDownloads": 678334,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5515,15 +4291,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1413211_utility-copper-golem.jpg",
     "downloadUrl": "mods/1413211_utility-copper-golem_Copper golem V2.0.mcaddon",
-    "demoStats": {
-      "downloads": 919890,
-      "rating": 4.3,
-      "ratingCount": 34869
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "4634617f692fbda450387a69"
+    "statsId": "4634617f692fbda450387a69",
+    "estimatedDownloads": 919890,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5533,15 +4305,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1416679_utility-elder-guardian.jpg",
     "downloadUrl": "mods/1416679_utility-elder-guardian_Utility ElderGuardian.mcaddon",
-    "demoStats": {
-      "downloads": 108758,
-      "rating": 4.0,
-      "ratingCount": 4147
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "57c5b7329270bfd934c52b34"
+    "statsId": "57c5b7329270bfd934c52b34",
+    "estimatedDownloads": 108758,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5551,15 +4319,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1413201_utility-redstone.jpg",
     "downloadUrl": "mods/1413201_utility-redstone_Utility Anti Redstone.mcaddon",
-    "demoStats": {
-      "downloads": 967364,
-      "rating": 3.8,
-      "ratingCount": 14360
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c1f4d77b78bc2bf0d6a84339"
+    "statsId": "c1f4d77b78bc2bf0d6a84339",
+    "estimatedDownloads": 967364,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5569,15 +4333,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1411875_utility-terrain.jpg",
     "downloadUrl": "mods/1411875_utility-terrain_Utility Terrain V2.0_fix.mcaddon",
-    "demoStats": {
-      "downloads": 228859,
-      "rating": 3.8,
-      "ratingCount": 7116
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "4a5a82031667f4a14aa8a8cd"
+    "statsId": "4a5a82031667f4a14aa8a8cd",
+    "estimatedDownloads": 228859,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5587,15 +4347,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1517210_kame-31171059.jpg",
     "downloadUrl": "mods/1517210_kame-31171059_kame-31171059.mcaddon",
-    "demoStats": {
-      "downloads": 379900,
-      "rating": 4.7,
-      "ratingCount": 13798
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "d4fe690543f169d674c495fa"
+    "statsId": "d4fe690543f169d674c495fa",
+    "estimatedDownloads": 379900,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5605,15 +4361,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1516947_tn-anticheat-english-version.jpg",
     "downloadUrl": "mods/1516947_tn-anticheat-english-version_Tn-anticheat_English-version.mcaddon",
-    "demoStats": {
-      "downloads": 344923,
-      "rating": 4.4,
-      "ratingCount": 6869
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "cf3aa6216112ac9b3c3cf5ce"
+    "statsId": "cf3aa6216112ac9b3c3cf5ce",
+    "estimatedDownloads": 344923,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5623,15 +4375,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1613987_smart-farming.jpg",
     "downloadUrl": "mods/1613987_smart-farming_SmartFarming.mcaddon",
-    "demoStats": {
-      "downloads": 476308,
-      "rating": 4.6,
-      "ratingCount": 18028
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "0397cbbd3c4230fb3ffead44"
+    "statsId": "0397cbbd3c4230fb3ffead44",
+    "estimatedDownloads": 476308,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5641,15 +4389,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1182235_large-meals-bedrock-unofficial-port.jpg",
     "downloadUrl": "mods/1182235_large-meals-bedrock-unofficial-port_LM_26.1.0.mcaddon",
-    "demoStats": {
-      "downloads": 80239,
-      "rating": 4.5,
-      "ratingCount": 1067
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "455c5ccbfbd2f5f6e3c77c7a"
+    "statsId": "455c5ccbfbd2f5f6e3c77c7a",
+    "estimatedDownloads": 80239,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5659,15 +4403,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1086522_brewin-and-chewin-bedrock-unofficial-port.jpg",
     "downloadUrl": "mods/1086522_brewin-and-chewin-bedrock-unofficial-port_BnC_26.0.2.mcaddon",
-    "demoStats": {
-      "downloads": 828650,
-      "rating": 3.9,
-      "ratingCount": 7507
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "c6226dee70369080afee90c1"
+    "statsId": "c6226dee70369080afee90c1",
+    "estimatedDownloads": 828650,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5677,15 +4417,11 @@
     "extension": ".mcpack",
     "imageUrl": "mods/1592809_every-block-drops-random-items-achievement.jpg",
     "downloadUrl": "mods/1592809_every-block-drops-random-items-achievement_RandomDrops.mcpack",
-    "demoStats": {
-      "downloads": 816730,
-      "rating": 3.9,
-      "ratingCount": 12102
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "e4186a54a7e5e47049d61b20"
+    "statsId": "e4186a54a7e5e47049d61b20",
+    "estimatedDownloads": 816730,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5695,15 +4431,11 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1501107_world-cup-2026-kits.jpg",
     "downloadUrl": "mods/1501107_world-cup-2026-kits_WORLD CUP 2026 KITS Medals Update.mcaddon",
-    "demoStats": {
-      "downloads": 869586,
-      "rating": 3.6,
-      "ratingCount": 31384
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "80c8f5ed7f09f5410cc1c339"
+    "statsId": "80c8f5ed7f09f5410cc1c339",
+    "estimatedDownloads": 869586,
+    "actualDownloads": 0,
+    "ratingSum": 0
   },
   {
     "category": "mods",
@@ -5713,14 +4445,10 @@
     "extension": ".mcaddon",
     "imageUrl": "mods/1340632_anime-box.jpg",
     "downloadUrl": "mods/1340632_anime-box_Anime Box 1.1.5.mcaddon",
-    "demoStats": {
-      "downloads": 158767,
-      "rating": 3.6,
-      "ratingCount": 2933
-    },
-    "downloads": 0,
-    "rating": 0,
     "ratingCount": 0,
-    "statsId": "201a9c456fb29655afaabcda"
+    "statsId": "201a9c456fb29655afaabcda",
+    "estimatedDownloads": 158767,
+    "actualDownloads": 0,
+    "ratingSum": 0
   }
 ]
