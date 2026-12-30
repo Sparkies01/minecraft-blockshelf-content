@@ -6,7 +6,16 @@
     "fileName": "AlmostAJungleVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/AlmostAJungleVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/AlmostAJungleVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/AlmostAJungleVillage.mcseed",
+    "demoStats": {
+      "downloads": 207874,
+      "rating": 4.8,
+      "ratingCount": 8346
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "0629ae7f84c10c9997e98af8"
   },
   {
     "category": "seeds",
@@ -15,7 +24,16 @@
     "fileName": "AppleVillageIsland.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/AppleVillageIsland.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/AppleVillageIsland.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/AppleVillageIsland.mcseed",
+    "demoStats": {
+      "downloads": 293880,
+      "rating": 4.2,
+      "ratingCount": 10082
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "ee91e9f81faeac69ef33e4bd"
   },
   {
     "category": "seeds",
@@ -24,7 +42,16 @@
     "fileName": "DesertMountainVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/DesertMountainVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/DesertMountainVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/DesertMountainVillage.mcseed",
+    "demoStats": {
+      "downloads": 497321,
+      "rating": 3.5,
+      "ratingCount": 5587
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "b3dd6b64870fb76e8f026e8a"
   },
   {
     "category": "seeds",
@@ -33,7 +60,16 @@
     "fileName": "DesertTripleVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/DesertTripleVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/DesertTripleVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/DesertTripleVillage.mcseed",
+    "demoStats": {
+      "downloads": 542122,
+      "rating": 3.9,
+      "ratingCount": 8594
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "3c32f986f3961424d84cc486"
   },
   {
     "category": "seeds",
@@ -42,7 +78,16 @@
     "fileName": "DoubleVillageAtSpawn.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/DoubleVillageAtSpawn.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/DoubleVillageAtSpawn.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/DoubleVillageAtSpawn.mcseed",
+    "demoStats": {
+      "downloads": 986026,
+      "rating": 4.4,
+      "ratingCount": 10695
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "edb14bd87686f5ef3d5d7fda"
   },
   {
     "category": "seeds",
@@ -51,7 +96,16 @@
     "fileName": "EpicOverhangsFloatingIslands.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/EpicOverhangsFloatingIslands.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/EpicOverhangsFloatingIslands.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/EpicOverhangsFloatingIslands.mcseed",
+    "demoStats": {
+      "downloads": 940429,
+      "rating": 4.5,
+      "ratingCount": 24551
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "678081a372b6c6580ed8249c"
   },
   {
     "category": "seeds",
@@ -60,7 +114,16 @@
     "fileName": "ExtremeHillsStrongholdVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/ExtremeHillsStrongholdVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ExtremeHillsStrongholdVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ExtremeHillsStrongholdVillage.mcseed",
+    "demoStats": {
+      "downloads": 727099,
+      "rating": 4.6,
+      "ratingCount": 32712
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "70001e3b9da726813119060d"
   },
   {
     "category": "seeds",
@@ -69,7 +132,16 @@
     "fileName": "ExtremeJungleBiome.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/ExtremeJungleBiome.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ExtremeJungleBiome.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ExtremeJungleBiome.mcseed",
+    "demoStats": {
+      "downloads": 218886,
+      "rating": 3.8,
+      "ratingCount": 3618
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "d09b406682f0b122b227ee1e"
   },
   {
     "category": "seeds",
@@ -78,7 +150,16 @@
     "fileName": "ExtremeMountainIslands.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/ExtremeMountainIslands.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ExtremeMountainIslands.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ExtremeMountainIslands.mcseed",
+    "demoStats": {
+      "downloads": 770507,
+      "rating": 4.9,
+      "ratingCount": 20010
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "8b6d347b41f67ce42785de57"
   },
   {
     "category": "seeds",
@@ -87,7 +168,16 @@
     "fileName": "FindDiamondGoldIronOres.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/FindDiamondGoldIronOres.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/FindDiamondGoldIronOres.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/FindDiamondGoldIronOres.mcseed",
+    "demoStats": {
+      "downloads": 984089,
+      "rating": 3.9,
+      "ratingCount": 22045
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "6bb287a65b28f88fd9f089c4"
   },
   {
     "category": "seeds",
@@ -96,7 +186,16 @@
     "fileName": "FiveVillages.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/FiveVillages.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/FiveVillages.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/FiveVillages.mcseed",
+    "demoStats": {
+      "downloads": 667688,
+      "rating": 3.7,
+      "ratingCount": 9108
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "79cd9be0c933b35e4e059458"
   },
   {
     "category": "seeds",
@@ -105,7 +204,16 @@
     "fileName": "FiveVillagesAtSpawn.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/FiveVillagesAtSpawn.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/FiveVillagesAtSpawn.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/FiveVillagesAtSpawn.mcseed",
+    "demoStats": {
+      "downloads": 498604,
+      "rating": 4.4,
+      "ratingCount": 12715
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "b042dcb9ba2668831e5037ca"
   },
   {
     "category": "seeds",
@@ -114,7 +222,16 @@
     "fileName": "ForestVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/ForestVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ForestVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ForestVillage.mcseed",
+    "demoStats": {
+      "downloads": 992737,
+      "rating": 4.9,
+      "ratingCount": 30997
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "8caf7a64c2f4d9ae40dc227f"
   },
   {
     "category": "seeds",
@@ -123,7 +240,16 @@
     "fileName": "GlichedIceVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/GlichedIceVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/GlichedIceVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/GlichedIceVillage.mcseed",
+    "demoStats": {
+      "downloads": 348482,
+      "rating": 3.6,
+      "ratingCount": 11475
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "336498ed2860d327910d6697"
   },
   {
     "category": "seeds",
@@ -132,7 +258,16 @@
     "fileName": "GlitchedDoubleVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/GlitchedDoubleVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/GlitchedDoubleVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/GlitchedDoubleVillage.mcseed",
+    "demoStats": {
+      "downloads": 432994,
+      "rating": 4.5,
+      "ratingCount": 15677
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "57607179ba00aed2bd62033a"
   },
   {
     "category": "seeds",
@@ -141,7 +276,16 @@
     "fileName": "GlitchedVillageIsland.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/GlitchedVillageIsland.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/GlitchedVillageIsland.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/GlitchedVillageIsland.mcseed",
+    "demoStats": {
+      "downloads": 772601,
+      "rating": 4.2,
+      "ratingCount": 22348
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "390d7bc4edd72555b7acd665"
   },
   {
     "category": "seeds",
@@ -150,7 +294,16 @@
     "fileName": "GoldDiamondsUnderSpawn.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/GoldDiamondsUnderSpawn.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/GoldDiamondsUnderSpawn.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/GoldDiamondsUnderSpawn.mcseed",
+    "demoStats": {
+      "downloads": 893245,
+      "rating": 3.5,
+      "ratingCount": 34068
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "8ee9c79efbc4fa0709cd1826"
   },
   {
     "category": "seeds",
@@ -159,7 +312,16 @@
     "fileName": "HalfJungleVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/HalfJungleVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/HalfJungleVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/HalfJungleVillage.mcseed",
+    "demoStats": {
+      "downloads": 608648,
+      "rating": 4.6,
+      "ratingCount": 23855
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "8cbb89c81af824f4ba23168f"
   },
   {
     "category": "seeds",
@@ -168,7 +330,16 @@
     "fileName": "HighRiseBuildinginaVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/HighRiseBuildinginaVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/HighRiseBuildinginaVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/HighRiseBuildinginaVillage.mcseed",
+    "demoStats": {
+      "downloads": 522657,
+      "rating": 4.2,
+      "ratingCount": 16330
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "b3649e675857c6ae02d5e8c6"
   },
   {
     "category": "seeds",
@@ -177,7 +348,16 @@
     "fileName": "IslandVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/IslandVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/IslandVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/IslandVillage.mcseed",
+    "demoStats": {
+      "downloads": 641528,
+      "rating": 4.0,
+      "ratingCount": 26976
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "14b0d428376c0713cc21a93a"
   },
   {
     "category": "seeds",
@@ -186,7 +366,16 @@
     "fileName": "IslandVillageWithBlacksmith.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/IslandVillageWithBlacksmith.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/IslandVillageWithBlacksmith.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/IslandVillageWithBlacksmith.mcseed",
+    "demoStats": {
+      "downloads": 821950,
+      "rating": 4.8,
+      "ratingCount": 21419
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "68a49686245ab9925d183d40"
   },
   {
     "category": "seeds",
@@ -195,7 +384,16 @@
     "fileName": "LavaIsland.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/LavaIsland.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/LavaIsland.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/LavaIsland.mcseed",
+    "demoStats": {
+      "downloads": 926583,
+      "rating": 3.7,
+      "ratingCount": 18568
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "0acbb7088e0b7e1738b72f6a"
   },
   {
     "category": "seeds",
@@ -204,7 +402,16 @@
     "fileName": "MassiveTemple.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/MassiveTemple.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MassiveTemple.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MassiveTemple.mcseed",
+    "demoStats": {
+      "downloads": 14313,
+      "rating": 5.0,
+      "ratingCount": 639
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "74b687a929efc90592858f3d"
   },
   {
     "category": "seeds",
@@ -213,7 +420,16 @@
     "fileName": "MiniSurvivalIsland.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/MiniSurvivalIsland.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MiniSurvivalIsland.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MiniSurvivalIsland.mcseed",
+    "demoStats": {
+      "downloads": 185974,
+      "rating": 4.6,
+      "ratingCount": 6693
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "ed1fde77dd2c21320841dd5f"
   },
   {
     "category": "seeds",
@@ -222,7 +438,16 @@
     "fileName": "MountainOverhang.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/MountainOverhang.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MountainOverhang.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MountainOverhang.mcseed",
+    "demoStats": {
+      "downloads": 938497,
+      "rating": 4.7,
+      "ratingCount": 12869
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "b1aacda799685d95164afc5f"
   },
   {
     "category": "seeds",
@@ -231,7 +456,16 @@
     "fileName": "MushroomBiomeAtSpawn.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/MushroomBiomeAtSpawn.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MushroomBiomeAtSpawn.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MushroomBiomeAtSpawn.mcseed",
+    "demoStats": {
+      "downloads": 35596,
+      "rating": 4.0,
+      "ratingCount": 886
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "ae61185d284a426ed6a640e5"
   },
   {
     "category": "seeds",
@@ -240,7 +474,16 @@
     "fileName": "MushroomIsland.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/MushroomIsland.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MushroomIsland.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/MushroomIsland.mcseed",
+    "demoStats": {
+      "downloads": 577808,
+      "rating": 3.7,
+      "ratingCount": 11015
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "28f3de6f3f5267a02f272aaa"
   },
   {
     "category": "seeds",
@@ -249,7 +492,16 @@
     "fileName": "RareIslandVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/RareIslandVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/RareIslandVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/RareIslandVillage.mcseed",
+    "demoStats": {
+      "downloads": 296263,
+      "rating": 4.8,
+      "ratingCount": 12665
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "f07958e48c3c77b11a383d5c"
   },
   {
     "category": "seeds",
@@ -258,7 +510,16 @@
     "fileName": "SandVillageInThreeDifferentBiomes.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/SandVillageInThreeDifferentBiomes.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/SandVillageInThreeDifferentBiomes.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/SandVillageInThreeDifferentBiomes.mcseed",
+    "demoStats": {
+      "downloads": 422171,
+      "rating": 5.0,
+      "ratingCount": 12867
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "882565278ddf8402ffe21546"
   },
   {
     "category": "seeds",
@@ -267,7 +528,16 @@
     "fileName": "SmallMountainVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/SmallMountainVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/SmallMountainVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/SmallMountainVillage.mcseed",
+    "demoStats": {
+      "downloads": 250768,
+      "rating": 4.7,
+      "ratingCount": 6997
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "9104f00a71f1c31ac2522831"
   },
   {
     "category": "seeds",
@@ -276,7 +546,16 @@
     "fileName": "ThreeVillagesGreatChests.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/ThreeVillagesGreatChests.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ThreeVillagesGreatChests.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/ThreeVillagesGreatChests.mcseed",
+    "demoStats": {
+      "downloads": 957931,
+      "rating": 4.2,
+      "ratingCount": 37102
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "f11007c9235d7ee7b7ecbbbb"
   },
   {
     "category": "seeds",
@@ -285,7 +564,16 @@
     "fileName": "TripleVillageAtSpawn.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/TripleVillageAtSpawn.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TripleVillageAtSpawn.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TripleVillageAtSpawn.mcseed",
+    "demoStats": {
+      "downloads": 220645,
+      "rating": 3.9,
+      "ratingCount": 4636
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "9bd1eed30125029ad1d1a7d7"
   },
   {
     "category": "seeds",
@@ -294,7 +582,16 @@
     "fileName": "TwoDoubleVillages.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/TwoDoubleVillages.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TwoDoubleVillages.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TwoDoubleVillages.mcseed",
+    "demoStats": {
+      "downloads": 782920,
+      "rating": 4.0,
+      "ratingCount": 27160
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "1f76fdfbb4de8471fdb65d3d"
   },
   {
     "category": "seeds",
@@ -303,7 +600,16 @@
     "fileName": "TwoSurvivalIslands.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/TwoSurvivalIslands.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TwoSurvivalIslands.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TwoSurvivalIslands.mcseed",
+    "demoStats": {
+      "downloads": 942340,
+      "rating": 4.7,
+      "ratingCount": 29512
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "3c4cde692efea8e2e397a3b1"
   },
   {
     "category": "seeds",
@@ -312,7 +618,16 @@
     "fileName": "TwoVillages.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/TwoVillages.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TwoVillages.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TwoVillages.mcseed",
+    "demoStats": {
+      "downloads": 532219,
+      "rating": 4.9,
+      "ratingCount": 21951
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "4f9a840396043f213ca50eea"
   },
   {
     "category": "seeds",
@@ -321,7 +636,16 @@
     "fileName": "TwoVillagesNearSpawn.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/TwoVillagesNearSpawn.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TwoVillagesNearSpawn.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/TwoVillagesNearSpawn.mcseed",
+    "demoStats": {
+      "downloads": 679145,
+      "rating": 4.1,
+      "ratingCount": 22913
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "fe3247b829aabe64d2f46770"
   },
   {
     "category": "seeds",
@@ -330,6 +654,15 @@
     "fileName": "UnusualDoubleVillage.mcseed",
     "extension": ".mcseed",
     "imageUrl": "https://raw.githubusercontent.com/Sparkies01/minecraft-blockshelf-content/main/images/seeds/UnusualDoubleVillage.jpg",
-    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/UnusualDoubleVillage.mcseed"
+    "downloadUrl": "https://github.com/Sparkies01/minecraft-blockshelf-content/releases/download/content-seeds-v1/UnusualDoubleVillage.mcseed",
+    "demoStats": {
+      "downloads": 923308,
+      "rating": 4.9,
+      "ratingCount": 35028
+    },
+    "downloads": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "statsId": "1ee7ce7b57355c498b7f93e7"
   }
 ]
